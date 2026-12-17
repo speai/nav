@@ -36,8 +36,7 @@
 
 .kicker {
   display: flex; align-items: center; gap: var(--sp-2);
-  font-size: var(--fs-micro); font-weight: 600; letter-spacing: .14em;
-  color: var(--ink-faint); margin: 0 0 var(--sp-3);
+  font-size: var(--fs-micro); font-weight: 650; letter-spacing: .06em; margin: 0 0 var(--sp-3);
 }
 
 .kicker::before {
@@ -55,7 +54,7 @@
 
 .lede {
   color: var(--ink-mid); font-size: var(--lede); line-height: var(--lede-lh);
-  max-width: 60ch; margin: 0;
+  max-width: var(--measure-wide); margin: 0;
 }
 
 .section { padding-block: var(--section-pad); border-top: 1px solid var(--line); }
@@ -253,8 +252,8 @@ td a:hover { color: var(--accent, var(--brand)); }
 }
 .fx-entry-lead {
   margin: 0 0 var(--sp-5);
-  font-size: var(--fs-md);
-  line-height: var(--lh-body);
+  font-size: var(--lede);
+  line-height: 1.58;
   color: var(--ink-mid);
 }
 .fx-entry-sec { margin: var(--sp-5) 0; }
@@ -324,11 +323,11 @@ td a:hover { color: var(--accent, var(--brand)); }
 /* 2026-10-03：原 padding-top: 3rem(48px) + 后续 .cat-group 的 --section-pad(40px)
    叠加 → 实测首屏空白带 176px（y=296~472）。改用全站同一档。 */
 .hero { padding: var(--section-pad) 0 var(--sp-3); }
-.eyebrow { font-size:var(--fs-xs); letter-spacing: .18em; color: var(--ink-mid); margin: 0 0 .5rem; }
+.eyebrow { font-size: var(--fs-micro); letter-spacing: .06em; color: var(--ink-dim); margin: 0 0 .5rem; }
 /* 2026-10-03：原 clamp(2rem,5vw,3.4rem) → 3.4rem = 54.4px（非整数）。
    接入全站 --display-sub 档，与其它站同一尺度。 */
 .h1 { margin: 0 0 .75rem; }
-.lede { font-size:var(--fs-sm); color: var(--ink-mid); max-width: var(--measure); margin: 0 0 .5rem; }
+.lede { font-size: var(--lede); color: var(--ink-mid); max-width: var(--measure-wide); margin: 0 0 .5rem; }
 .dim { opacity: .8; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
@@ -367,9 +366,8 @@ td a:hover { color: var(--accent, var(--brand)); }
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
 .chip {
   display: inline-flex; align-items: center; gap: .4rem;
-  padding: .35rem .75rem; font: inherit; font-size:var(--fs-xs); cursor: pointer;
-  border: 1px solid var(--border, rgba(127,127,127,.35)); border-radius: 999px;
-  background: transparent; color: var(--ink-mid);
+  padding: 6px 12px; font: inherit; font-size:var(--fs-xs); cursor: pointer;
+  border: 1px solid var(--line-mid); border-radius: 999px;
 }
 .chip em { font-style: normal; opacity: .6; font-size:var(--fs-xs); }
 .chip:hover { border-color: var(--cyan); color: inherit; }
@@ -456,7 +454,7 @@ td a:hover { color: var(--accent, var(--brand)); }
   display: flex; flex-direction: column; gap: .35rem;
   padding: .9rem 1rem; border-radius:var(--r); text-decoration: none; color: inherit;
   border: 1px solid var(--border, rgba(127,127,127,.28));
-  background: var(--bg-panel, rgba(127,127,127,.06));
+  background: var(--bg-panel);
   transition: transform .18s ease, border-color .18s ease;
   flex: 1;
 }
@@ -571,15 +569,14 @@ html[data-lang="zh"] .c-tg i span[data-en] { margin-left: .35em; }
 .dir-tools { display: flex; align-items: center; justify-content: flex-end; gap: var(--sp-2); flex: 1 1 320px; min-width: 0; }
 .dir-search { flex: 1 1 220px; max-width: 360px; min-width: 0; }
 .dir-search input {
-  width: 100%; padding: .62rem .8rem; font: inherit; font-size: var(--fs-sm);
+  width: 100%; padding: .62rem .8rem; font: inherit; font-size: var(--fs-xs);
   border: 1px solid var(--line-mid); border-radius: var(--r-sm);
-  background: var(--bg-panel); color: var(--ink);
+  background: var(--bg-inset); color: var(--ink);
 }
 .dir-search input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .reset-btn {
   flex: none; font: inherit; font-size: var(--fs-xs);
-  padding: .5rem .65rem; border: 1px solid var(--line); border-radius: var(--r-sm);
-  background: var(--bg-panel); color: var(--ink-mid); cursor: pointer;
+  padding: 10px 18px; border: 1px solid var(--line-mid); border-radius: var(--r-sm); color: var(--ink); cursor: pointer;
 }
 .reset-btn:hover { border-color: var(--brand-line); color: var(--ink); }
 

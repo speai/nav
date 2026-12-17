@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>AI Directory</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Directory","url":"https://nav.specul.com/en/","description":"600+ off-site entries, grouped by use; the name opens the official site.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"mainEntity":{"@type":"ItemList","numberOfItems":633,"itemListElement":[{"@type":"ListItem","position":1,"name":"ChatGPT","url":"https://chatgpt.com"},{"@type":"ListItem","position":2,"name":"ChatGPT Work","url":"https://chatgpt.com/work"},{"@type":"ListItem","position":3,"name":"Claude","url":"https://claude.ai"},{"@type":"ListItem","position":4,"name":"Claude Fable 5.2","url":"https://www.anthropic.com/claude/fable"},{"@type":"ListItem","position":5,"name":"Gemini","url":"https://gemini.google.com"},{"@type":"ListItem","position":6,"name":"Gemini Omni","url":"https://deepmind.google/models/gemini-omni/"},{"@type":"ListItem","position":7,"name":"DeepSeek","url":"https://chat.deepseek.com"},{"@type":"ListItem","position":8,"name":"Kimi","url":"https://www.kimi.com"},{"@type":"ListItem","position":9,"name":"通义千问","url":"https://tongyi.aliyun.com"},{"@type":"ListItem","position":10,"name":"文心一言","url":"https://yiyan.baidu.com/"},{"@type":"ListItem","position":11,"name":"豆包","url":"https://www.doubao.com"},{"@type":"ListItem","position":12,"name":"Grok","url":"https://grok.com"},{"@type":"ListItem","position":13,"name":"Perplexity","url":"https://www.perplexity.ai"},{"@type":"ListItem","position":14,"name":"智谱清言","url":"https://chatglm.cn"},{"@type":"ListItem","position":15,"name":"讯飞星火","url":"https://xinghuo.xfyun.cn"},{"@type":"ListItem","position":16,"name":"百川智能","url":"https://www.baichuan-ai.com"},{"@type":"ListItem","position":17,"name":"腾讯混元","url":"https://hunyuan.tencent.com"},{"@type":"ListItem","position":18,"name":"腾讯元宝","url":"https://yuanbao.tencent.com"},{"@type":"ListItem","position":19,"name":"海螺 AI","url":"https://hailuoai.com"},{"@type":"ListItem","position":20,"name":"阶跃星辰","url":"https://www.stepfun.com"}]}}</script>
 <meta content="AI Directory" name="twitter:title"/><meta content="600+ off-site entries, grouped by use; the name opens the official site." name="twitter:description"/><link href="https://nav.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://nav.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://nav.specul.com/" hreflang="x-default" rel="alternate"/></head>
@@ -32,14 +32,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -57,24 +57,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -2606,57 +2606,57 @@
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-coding-agents.html" id="i-对比写代码-agent-怎么选" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-coding-agents.html" id="i-对比写代码-agent-怎么选" rel="noopener" target="_blank">
 <span class="c-nm">Compare: coding agents</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-chat-assistants.html" id="i-对比聊天助手怎么选" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-chat-assistants.html" id="i-对比聊天助手怎么选" rel="noopener" target="_blank">
 <span class="c-nm">Compare: chat assistants</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-media-tools.html" id="i-对比图像与视频工具链怎么选" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-media-tools.html" id="i-对比图像与视频工具链怎么选" rel="noopener" target="_blank">
 <span class="c-nm">Compare: image &amp; video toolchains</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-local-runners.html" id="i-对比本地-runner-怎么选" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-local-runners.html" id="i-对比本地-runner-怎么选" rel="noopener" target="_blank">
 <span class="c-nm">Compare: local runners</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-agent-frameworks.html" id="i-对比agent-框架怎么选" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-agent-frameworks.html" id="i-对比agent-框架怎么选" rel="noopener" target="_blank">
 <span class="c-nm">Compare: agent frameworks</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-research-tools.html" id="i-对比研究工具怎么选" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-research-tools.html" id="i-对比研究工具怎么选" rel="noopener" target="_blank">
 <span class="c-nm">Compare: research tools</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/compare-browser-agents.html" id="i-对比浏览器-agent-三选一" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/compare-browser-agents.html" id="i-对比浏览器-agent-三选一" rel="noopener" target="_blank">
 <span class="c-nm">Compare: three browser agents</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/exercise-builder.html" id="i-练习builder-带引用问答" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/exercise-builder.html" id="i-练习builder-带引用问答" rel="noopener" target="_blank">
 <span class="c-nm">Exercise: builder cited Q&amp;A</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/exercise-creator.html" id="i-练习creator-三件套" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/exercise-creator.html" id="i-练习creator-三件套" rel="noopener" target="_blank">
 <span class="c-nm">Exercise: creator three-piece kit</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/exercise-manager.html" id="i-练习manager-决策备忘录" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/exercise-manager.html" id="i-练习manager-决策备忘录" rel="noopener" target="_blank">
 <span class="c-nm">Exercise: manager decision memo</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="learn" data-tags="工作流·学术">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/selftest-20.html" id="i-自测20-题含答案" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/selftest-20.html" id="i-自测20-题含答案" rel="noopener" target="_blank">
 <span class="c-nm">Self-test: 20 questions (with answers)</span>
 </a>
 </div>
@@ -3181,62 +3181,62 @@
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/toolkit-prompt-context.html" id="i-specul-提示词与上下文模板" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/toolkit-prompt-context.html" id="i-specul-提示词与上下文模板" rel="noopener" target="_blank">
 <span class="c-nm">Specul prompt &amp; context templates</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/toolkit-agent-ops.html" id="i-specul-agent-评估与护栏模板" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/toolkit-agent-ops.html" id="i-specul-agent-评估与护栏模板" rel="noopener" target="_blank">
 <span class="c-nm">Specul agent evaluation &amp; guardrail templates</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/toolkit-rights-cost.html" id="i-specul-权限与成本模板" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/toolkit-rights-cost.html" id="i-specul-权限与成本模板" rel="noopener" target="_blank">
 <span class="c-nm">Specul permission &amp; cost templates</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/playbook-fix-a-bug.html" id="i-playbook修一个真实-bug" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/playbook-fix-a-bug.html" id="i-playbook修一个真实-bug" rel="noopener" target="_blank">
 <span class="c-nm">Playbook: fix a real bug</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/playbook-60s-video.html" id="i-playbook做一条-60-秒视频" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/playbook-60s-video.html" id="i-playbook做一条-60-秒视频" rel="noopener" target="_blank">
 <span class="c-nm">Playbook: make a 60-second video</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/playbook-research-brief.html" id="i-playbook做一份可核查的研究简报" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/playbook-research-brief.html" id="i-playbook做一份可核查的研究简报" rel="noopener" target="_blank">
 <span class="c-nm">Playbook: a verifiable research brief</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/playbook-service-agent.html" id="i-playbook搭一个客服-agent" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/playbook-service-agent.html" id="i-playbook搭一个客服-agent" rel="noopener" target="_blank">
 <span class="c-nm">Playbook: build a support agent</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/playbook-local-model.html" id="i-playbook在本机跑一个模型" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/playbook-local-model.html" id="i-playbook在本机跑一个模型" rel="noopener" target="_blank">
 <span class="c-nm">Playbook: run a model locally</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="合规">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/cn-availability.html" id="i-指南国内可用性怎么读" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/cn-availability.html" id="i-指南国内可用性怎么读" rel="noopener" target="_blank">
 <span class="c-nm">Guide: reading mainland availability</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/changes-2026-q3-q4.html" id="i-速记2026-q3q4-变更" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/changes-2026-q3-q4.html" id="i-速记2026-q3q4-变更" rel="noopener" target="_blank">
 <span class="c-nm">Brief: 2026 Q3–Q4 changes</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="工作流">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/playbook-team-90days.html" id="i-playbook团队-90-天落地" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/playbook-team-90days.html" id="i-playbook团队-90-天落地" rel="noopener" target="_blank">
 <span class="c-nm">Playbook: 90-day team rollout</span>
 </a>
 </div>
 <div class="card-wrap" data-cat="tools" data-tags="合规">
-<a class="c-link" href="https://tools.specul.com/mcp/guides/checklist-procurement-access.html" id="i-清单采购与权限审计" rel="noopener" target="_blank">
+<a class="c-link" href="https://tools.specul.com/en/mcp/guides/checklist-procurement-access.html" id="i-清单采购与权限审计" rel="noopener" target="_blank">
 <span class="c-nm">Checklist: procurement &amp; access audit</span>
 </a>
 </div>
@@ -3383,7 +3383,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
@@ -3395,5 +3395,5 @@
 <a href="https://chain.specul.com/en/"><span aria-hidden="true" class="ti">◇</span>Chain</a>
 <a aria-current="page" data-nav-group="external" href="https://nav.specul.com/en/"><span aria-hidden="true" class="ti">↗</span>Nav</a>
 </nav>
-<script defer="" src="/directory.js"></script></body>
+<script defer="" src="/directory.js?v=fa7fbf33e84e"></script></body>
 </html>
