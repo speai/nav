@@ -17,11 +17,12 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="/brand.js?v=0f5068992789"></script>
-<link href="/brand.css?v=0f5068992789" rel="stylesheet"/>
+<script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
+<link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=7aef4aad2adf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Directory","url":"https://nav.specul.com/en/","description":"600+ off-site entries, grouped by use; the name opens the official site.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"mainEntity":{"@type":"ItemList","numberOfItems":633,"itemListElement":[{"@type":"ListItem","position":1,"name":"ChatGPT","url":"https://chatgpt.com"},{"@type":"ListItem","position":2,"name":"ChatGPT Work","url":"https://chatgpt.com/work"},{"@type":"ListItem","position":3,"name":"Claude","url":"https://claude.ai"},{"@type":"ListItem","position":4,"name":"Claude Fable 5.2","url":"https://www.anthropic.com/claude/fable"},{"@type":"ListItem","position":5,"name":"Gemini","url":"https://gemini.google.com"},{"@type":"ListItem","position":6,"name":"Gemini Omni","url":"https://deepmind.google/models/gemini-omni/"},{"@type":"ListItem","position":7,"name":"DeepSeek","url":"https://chat.deepseek.com"},{"@type":"ListItem","position":8,"name":"Kimi","url":"https://www.kimi.com"},{"@type":"ListItem","position":9,"name":"通义千问","url":"https://tongyi.aliyun.com"},{"@type":"ListItem","position":10,"name":"文心一言","url":"https://yiyan.baidu.com/"},{"@type":"ListItem","position":11,"name":"豆包","url":"https://www.doubao.com"},{"@type":"ListItem","position":12,"name":"Grok","url":"https://grok.com"},{"@type":"ListItem","position":13,"name":"Perplexity","url":"https://www.perplexity.ai"},{"@type":"ListItem","position":14,"name":"智谱清言","url":"https://chatglm.cn"},{"@type":"ListItem","position":15,"name":"讯飞星火","url":"https://xinghuo.xfyun.cn"},{"@type":"ListItem","position":16,"name":"百川智能","url":"https://www.baichuan-ai.com"},{"@type":"ListItem","position":17,"name":"腾讯混元","url":"https://hunyuan.tencent.com"},{"@type":"ListItem","position":18,"name":"腾讯元宝","url":"https://yuanbao.tencent.com"},{"@type":"ListItem","position":19,"name":"海螺 AI","url":"https://hailuoai.com"},{"@type":"ListItem","position":20,"name":"阶跃星辰","url":"https://www.stepfun.com"}]}}</script>
-<meta content="AI Directory" name="twitter:title"/><meta content="600+ off-site entries, grouped by use; the name opens the official site." name="twitter:description"/><link href="https://nav.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://nav.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://nav.specul.com/" hreflang="x-default" rel="alternate"/></head>
+<meta content="AI Directory" name="twitter:title"/><meta content="600+ off-site entries, grouped by use; the name opens the official site." name="twitter:description"/><link href="https://nav.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://nav.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://nav.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
+</head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -128,7 +129,639 @@
 <button class="chip" data-cat="safety">AI safety &amp; governance</button></nav>
 <p class="empty" hidden="" id="empty">No matching entries.</p>
 <p aria-live="polite" class="dir-count" id="filtered-count" role="status"></p>
-<noscript><p class="note">Directory entries are rendered in your browser; enable JavaScript to search and filter, or start with <a href="/en/fit.html">100 common entries</a>。</p></noscript>
+<noscript><p class="note">JavaScript is off: search and category filters are unavailable; the complete directory is listed below as direct links. Enable JavaScript to search and filter, or start with <a href="/en/fit.html">100 common entries</a>.</p><ul class="dir-noscript"><li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="ChatGPT" href="https://chatgpt.com" id="i-chatgpt" rel="noopener" target="_blank">ChatGPT</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="ChatGPT Work" href="https://chatgpt.com/work" id="i-chatgpt-work" rel="noopener" target="_blank">ChatGPT Work</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Claude" href="https://claude.ai" id="i-claude" rel="noopener" target="_blank">Claude</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Claude Fable 5.2" href="https://www.anthropic.com/claude/fable" id="i-claude-fable-52" rel="noopener" target="_blank">Claude Fable 5.2</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Gemini" href="https://gemini.google.com" id="i-gemini" rel="noopener" target="_blank">Gemini</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="DeepSeek" href="https://chat.deepseek.com" id="i-deepseek" rel="noopener" target="_blank">DeepSeek</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Kimi" href="https://www.kimi.com" id="i-kimi" rel="noopener" target="_blank">Kimi</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Qwen" href="https://tongyi.aliyun.com" id="i-通义千问" rel="noopener" target="_blank">Qwen</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="ERNIE Bot" href="https://yiyan.baidu.com/" id="i-文心一言" rel="noopener" target="_blank">ERNIE Bot</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Doubao" href="https://www.doubao.com" id="i-豆包" rel="noopener" target="_blank">Doubao</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Grok" href="https://grok.com" id="i-grok" rel="noopener" target="_blank">Grok</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Perplexity" href="https://www.perplexity.ai" id="i-perplexity" rel="noopener" target="_blank">Perplexity</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="ChatGLM" href="https://chatglm.cn" id="i-智谱清言" rel="noopener" target="_blank">ChatGLM</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="iFLYTEK Spark" href="https://xinghuo.xfyun.cn" id="i-讯飞星火" rel="noopener" target="_blank">iFLYTEK Spark</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Baichuan AI" href="https://www.baichuan-ai.com" id="i-百川智能" rel="noopener" target="_blank">Baichuan AI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Tencent Hunyuan" href="https://hunyuan.tencent.com" id="i-腾讯混元" rel="noopener" target="_blank">Tencent Hunyuan</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Tencent Yuanbao" href="https://yuanbao.tencent.com" id="i-腾讯元宝" rel="noopener" target="_blank">Tencent Yuanbao</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="MiniMax" href="https://hailuoai.com" id="i-海螺-ai" rel="noopener" target="_blank">MiniMax</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="StepFun" href="https://www.stepfun.com" id="i-阶跃星辰" rel="noopener" target="_blank">StepFun</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Cohere" href="https://cohere.com" id="i-cohere" rel="noopener" target="_blank">Cohere</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Mistral Le Chat" href="https://chat.mistral.ai" id="i-mistral-le-chat" rel="noopener" target="_blank">Mistral Le Chat</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Character.ai" href="https://character.ai" id="i-characterai" rel="noopener" target="_blank">Character.ai</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Poe" href="https://poe.com" id="i-poe" rel="noopener" target="_blank">Poe</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="HuggingChat" href="https://huggingface.co/chat" id="i-huggingchat" rel="noopener" target="_blank">HuggingChat</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Anthropic Console" href="https://console.anthropic.com" id="i-anthropic-console" rel="noopener" target="_blank">Anthropic Console</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Meta AI" href="https://www.meta.ai" id="i-meta-ai" rel="noopener" target="_blank">Meta AI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Meta Muse" href="https://muse.ai/" id="i-meta-muse" rel="noopener" target="_blank">Meta Muse</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Pi" href="https://pi.ai" id="i-pi" rel="noopener" target="_blank">Pi</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="DeepSeek" href="https://platform.deepseek.com" id="i-deepseek-平台" rel="noopener" target="_blank">DeepSeek</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Google AI Studio" href="https://aistudio.google.com" id="i-google-ai-studio" rel="noopener" target="_blank">Google AI Studio</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Reka AI" href="https://www.reka.ai" id="i-reka-ai" rel="noopener" target="_blank">Reka AI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="AI21 Labs" href="https://www.ai21.com" id="i-ai21-labs" rel="noopener" target="_blank">AI21 Labs</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Writer" href="https://writer.com" id="i-writer" rel="noopener" target="_blank">Writer</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Metaso" href="https://metaso.cn" id="i-秘塔-ai-搜索" rel="noopener" target="_blank">Metaso</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Devv" href="https://devv.ai" id="i-devv" rel="noopener" target="_blank">Devv</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="You.com" href="https://you.com" id="i-youcom" rel="noopener" target="_blank">You.com</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Phind" href="https://www.phind.com" id="i-phind" rel="noopener" target="_blank">Phind</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Bucha" href="https://bocha.cn" id="i-博查-ai-搜索" rel="noopener" target="_blank">Bucha</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Brave Search" href="https://search.brave.com" id="i-brave-search" rel="noopener" target="_blank">Brave Search</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Consensus" href="https://consensus.app" id="i-consensus" rel="noopener" target="_blank">Consensus</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Andi Search" href="https://andisearch.com" id="i-andi-search" rel="noopener" target="_blank">Andi Search</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="PromptBase" href="https://promptbase.com" id="i-promptbase" rel="noopener" target="_blank">PromptBase</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="PromptHero" href="https://prompthero.com" id="i-prompthero" rel="noopener" target="_blank">PromptHero</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Artbreeder" href="https://www.artbreeder.com" id="i-artbreeder" rel="noopener" target="_blank">Artbreeder</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="PromptFolder" href="https://promptfolder.com" id="i-promptfolder" rel="noopener" target="_blank">PromptFolder</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="ChatGPT Prompt Plus" href="https://www.aiprm.com" id="i-chatgpt-prompt-plus" rel="noopener" target="_blank">ChatGPT Prompt Plus</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="SillyTavern" href="https://docs.sillytavern.app" id="i-sillytavern" rel="noopener" target="_blank">SillyTavern</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Microsoft Copilot" href="https://copilot.microsoft.com" id="i-microsoft-copilot" rel="noopener" target="_blank">Microsoft Copilot</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="NotebookLM" href="https://notebooklm.google.com" id="i-notebooklm" rel="noopener" target="_blank">NotebookLM</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Kagi" href="https://kagi.com" id="i-kagi" rel="noopener" target="_blank">Kagi</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Open WebUI" href="https://openwebui.com" id="i-open-webui" rel="noopener" target="_blank">Open WebUI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="LibreChat" href="https://www.librechat.ai" id="i-librechat" rel="noopener" target="_blank">LibreChat</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="01.AI" href="https://www.lingyiwanwu.com/" id="i-零一万物" rel="noopener" target="_blank">01.AI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="SenseTime SenseNova" href="https://www.sensetime.com/" id="i-商汤日日新" rel="noopener" target="_blank">SenseTime SenseNova</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Tiangong AI" href="https://www.tiangong.cn/" id="i-天工-ai" rel="noopener" target="_blank">Tiangong AI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Nami AI Search" href="https://www.n.cn/" id="i-纳米-ai-搜索" rel="noopener" target="_blank">Nami AI Search</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Quark AI" href="https://quark.cn/" id="i-夸克-ai" rel="noopener" target="_blank">Quark AI</a></li>
+<li class="card-wrap" data-cat="llm"><a class="c-link" data-en-name="Mistral AI" href="https://mistral.ai/" id="i-mistral-ai" rel="noopener" target="_blank">Mistral AI</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="GitHub Copilot" href="https://github.com/features/copilot" id="i-github-copilot" rel="noopener" target="_blank">GitHub Copilot</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Cursor" href="https://cursor.com" id="i-cursor" rel="noopener" target="_blank">Cursor</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Devin" href="https://devin.ai/" id="i-devin" rel="noopener" target="_blank">Devin</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Augment Code" href="https://www.augmentcode.com/" id="i-augment-code" rel="noopener" target="_blank">Augment Code</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Aider" href="https://aider.chat/" id="i-aider" rel="noopener" target="_blank">Aider</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Windsurf" href="https://devin.ai/desktop" id="i-windsurf" rel="noopener" target="_blank">Windsurf</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="v0" href="https://v0.app" id="i-v0" rel="noopener" target="_blank">v0</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Bolt.new" href="https://bolt.new" id="i-boltnew" rel="noopener" target="_blank">Bolt.new</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Qoder CN" href="https://qoder.com.cn" id="i-qoder-cn" rel="noopener" target="_blank">Qoder CN</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Qoder" href="https://qoder.com" id="i-qoder" rel="noopener" target="_blank">Qoder</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Qodo" href="https://www.qodo.ai" id="i-qodo" rel="noopener" target="_blank">Qodo</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Kilo Code" href="https://kilo.ai" id="i-kilo-code" rel="noopener" target="_blank">Kilo Code</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Wenxin Kuaima (Baidu Comate)" href="https://kuaima.baidu.com" id="i-文心快码" rel="noopener" target="_blank">Wenxin Kuaima (Baidu Comate)</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Replit" href="https://replit.com" id="i-replit" rel="noopener" target="_blank">Replit</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Sourcegraph Cody" href="https://sourcegraph.com" id="i-sourcegraph-cody" rel="noopener" target="_blank">Sourcegraph Cody</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="CodeRabbit" href="https://www.coderabbit.ai" id="i-coderabbit" rel="noopener" target="_blank">CodeRabbit</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Zed" href="https://zed.dev" id="i-zed" rel="noopener" target="_blank">Zed</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Tabby" href="https://tabbyml.com" id="i-tabby" rel="noopener" target="_blank">Tabby</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Cline" href="https://cline.bot" id="i-cline" rel="noopener" target="_blank">Cline</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Lovable" href="https://lovable.dev" id="i-lovable" rel="noopener" target="_blank">Lovable</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Tempo" href="https://tempo.new" id="i-tempo" rel="noopener" target="_blank">Tempo</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Anima" href="https://www.animaapp.com" id="i-anima" rel="noopener" target="_blank">Anima</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Locofy" href="https://www.locofy.ai" id="i-locofy" rel="noopener" target="_blank">Locofy</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Builder.io" href="https://www.builder.io" id="i-builderio" rel="noopener" target="_blank">Builder.io</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="AutoGPT" href="https://github.com/Significant-Gravitas/AutoGPT" id="i-autogpt" rel="noopener" target="_blank">AutoGPT</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Dify" href="https://dify.ai" id="i-dify" rel="noopener" target="_blank">Dify</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Coze" href="https://www.coze.cn" id="i-扣子-coze" rel="noopener" target="_blank">Coze</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Coze" href="https://www.coze.com" id="i-coze" rel="noopener" target="_blank">Coze</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Manus" href="https://manus.im" id="i-manus" rel="noopener" target="_blank">Manus</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Baidu AI Studio Agents" href="https://agents.baidu.com" id="i-百宝箱" rel="noopener" target="_blank">Baidu AI Studio Agents</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="LangGraph" href="https://langchain.com/langgraph" id="i-langgraph" rel="noopener" target="_blank">LangGraph</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="CrewAI" href="https://www.crewai.com" id="i-crewai" rel="noopener" target="_blank">CrewAI</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Relevance AI" href="https://relevanceai.com" id="i-relevance-ai" rel="noopener" target="_blank">Relevance AI</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Superagent" href="https://superagent.sh" id="i-superagent" rel="noopener" target="_blank">Superagent</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Botpress" href="https://botpress.com" id="i-botpress" rel="noopener" target="_blank">Botpress</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="SmythOS" href="https://github.com/smythos/sre" id="i-smythos" rel="noopener" target="_blank">SmythOS</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Google Antigravity" href="https://antigravity.google" id="i-google-antigravity" rel="noopener" target="_blank">Google Antigravity</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Trae" href="https://www.trae.ai" id="i-trae" rel="noopener" target="_blank">Trae</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Claude Code CLI" href="https://github.com/anthropics/claude-code" id="i-claude-code-cli" rel="noopener" target="_blank">Claude Code CLI</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Codex CLI" href="https://github.com/openai/codex" id="i-codex-cli" rel="noopener" target="_blank">Codex CLI</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Gemini CLI" href="https://github.com/google-gemini/gemini-cli" id="i-gemini-cli" rel="noopener" target="_blank">Gemini CLI</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Kiro" href="https://kiro.dev" id="i-kiro" rel="noopener" target="_blank">Kiro</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="OpenCode" href="https://opencode.ai" id="i-opencode" rel="noopener" target="_blank">OpenCode</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Amp" href="https://ampcode.com" id="i-amp" rel="noopener" target="_blank">Amp</a></li>
+<li class="card-wrap" data-cat="coding"><a class="c-link" data-en-name="Goose" href="https://github.com/aaif-goose/goose" id="i-goose" rel="noopener" target="_blank">Goose</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Gemini Omni" href="https://deepmind.google/models/gemini-omni/" id="i-gemini-omni" rel="noopener" target="_blank">Gemini Omni</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Canva" href="https://www.canva.com" id="i-canva" rel="noopener" target="_blank">Canva</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Microsoft Designer" href="https://designer.microsoft.com" id="i-microsoft-designer" rel="noopener" target="_blank">Microsoft Designer</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Uizard" href="https://uizard.io" id="i-uizard" rel="noopener" target="_blank">Uizard</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Jishi AI" href="https://js.design/ai" id="i-即时-ai" rel="noopener" target="_blank">Jishi AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Midjourney" href="https://www.midjourney.com" id="i-midjourney" rel="noopener" target="_blank">Midjourney</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Stable Diffusion" href="https://stability.ai" id="i-stable-diffusion" rel="noopener" target="_blank">Stable Diffusion</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="ComfyUI" href="https://github.com/comfyanonymous/ComfyUI" id="i-comfyui" rel="noopener" target="_blank">ComfyUI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Leonardo AI" href="https://leonardo.ai" id="i-leonardo-ai" rel="noopener" target="_blank">Leonardo AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Tongyi Wanxiang" href="https://tongyi.aliyun.com/wanxiang" id="i-通义万相" rel="noopener" target="_blank">Tongyi Wanxiang</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="SeaArt" href="https://www.seaart.ai" id="i-seaart" rel="noopener" target="_blank">SeaArt</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Krea AI" href="https://www.krea.ai" id="i-krea-ai" rel="noopener" target="_blank">Krea AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Clipdrop" href="https://clipdrop.co" id="i-clipdrop" rel="noopener" target="_blank">Clipdrop</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Tensor.art" href="https://tensor.art" id="i-tensorart" rel="noopener" target="_blank">Tensor.art</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Runway" href="https://runway.com" id="i-runway" rel="noopener" target="_blank">Runway</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="HeyGen" href="https://www.heygen.com" id="i-heygen" rel="noopener" target="_blank">HeyGen</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Synthesia" href="https://www.synthesia.io" id="i-synthesia" rel="noopener" target="_blank">Synthesia</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Luma AI" href="https://lumalabs.ai" id="i-luma-ai" rel="noopener" target="_blank">Luma AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Dreamina" href="https://jimeng.jianying.com" id="i-即梦" rel="noopener" target="_blank">Dreamina</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Pixverse" href="https://pixverse.ai" id="i-pixverse" rel="noopener" target="_blank">Pixverse</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Vidu" href="https://www.vidu.cn" id="i-vidu" rel="noopener" target="_blank">Vidu</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="CapCut" href="https://www.capcut.cn" id="i-剪映" rel="noopener" target="_blank">CapCut</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Genmo" href="https://www.genmo.ai" id="i-genmo" rel="noopener" target="_blank">Genmo</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="invideo AI" href="https://invideo.io" id="i-invideo-ai" rel="noopener" target="_blank">invideo AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Fliki" href="https://fliki.ai" id="i-fliki" rel="noopener" target="_blank">Fliki</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Descript" href="https://www.descript.com" id="i-descript" rel="noopener" target="_blank">Descript</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Suno" href="https://suno.com" id="i-suno" rel="noopener" target="_blank">Suno</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Udio" href="https://www.udio.com" id="i-udio" rel="noopener" target="_blank">Udio</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="ElevenLabs" href="https://elevenlabs.io" id="i-elevenlabs" rel="noopener" target="_blank">ElevenLabs</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Moyin" href="https://www.moyin.com" id="i-魔音工坊" rel="noopener" target="_blank">Moyin</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Murf AI" href="https://murf.ai" id="i-murf-ai" rel="noopener" target="_blank">Murf AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Speak" href="https://www.speak.com" id="i-speak" rel="noopener" target="_blank">Speak</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="AIVA" href="https://www.aiva.ai" id="i-aiva" rel="noopener" target="_blank">AIVA</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Soundraw" href="https://soundraw.io" id="i-soundraw" rel="noopener" target="_blank">Soundraw</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Boomy" href="https://boomy.com" id="i-boomy" rel="noopener" target="_blank">Boomy</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Meshy" href="https://www.meshy.ai" id="i-meshy" rel="noopener" target="_blank">Meshy</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Tripo AI" href="https://www.tripo3d.ai" id="i-tripo-ai" rel="noopener" target="_blank">Tripo AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Rodin" href="https://hyper3d.ai" id="i-rodin" rel="noopener" target="_blank">Rodin</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Spline AI" href="https://spline.design" id="i-spline-ai" rel="noopener" target="_blank">Spline AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="DeepMotion" href="https://www.deepmotion.com" id="i-deepmotion" rel="noopener" target="_blank">DeepMotion</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Kaedim" href="https://www.kaedim3d.com" id="i-kaedim" rel="noopener" target="_blank">Kaedim</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Xiaoice" href="https://www.xiaoice.com" id="i-小冰" rel="noopener" target="_blank">Xiaoice</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="D-ID" href="https://www.d-id.com" id="i-d-id" rel="noopener" target="_blank">D-ID</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Hour One" href="https://hourone.ai" id="i-hour-one" rel="noopener" target="_blank">Hour One</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="DeepBrain AI" href="https://www.deepbrain.io" id="i-deepbrain-ai" rel="noopener" target="_blank">DeepBrain AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="FLUX" href="https://bfl.ai/" id="i-flux" rel="noopener" target="_blank">FLUX</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Ideogram" href="https://ideogram.ai" id="i-ideogram" rel="noopener" target="_blank">Ideogram</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Veo" href="https://deepmind.google/technologies/veo/" id="i-veo" rel="noopener" target="_blank">Veo</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Hailuo Video" href="https://hailuoai.video" id="i-hailuo-video" rel="noopener" target="_blank">Hailuo Video</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Whisper" href="https://github.com/openai/whisper" id="i-whisper" rel="noopener" target="_blank">Whisper</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Deepgram" href="https://www.deepgram.com" id="i-deepgram" rel="noopener" target="_blank">Deepgram</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Adobe Firefly" href="https://www.adobe.com/products/firefly.html" id="i-adobe-firefly" rel="noopener" target="_blank">Adobe Firefly</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Google Pics" href="https://pics.google.com/" id="i-google-pics" rel="noopener" target="_blank">Google Pics</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Kling AI" href="https://klingai.com/" id="i-可灵-ai" rel="noopener" target="_blank">Kling AI</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Wan 3.0" href="https://wan.video/" id="i-wan-30" rel="noopener" target="_blank">Wan 3.0</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Pika" href="https://pika.art/" id="i-pika-labs" rel="noopener" target="_blank">Pika</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Seedream 5.5" href="https://seed.bytedance.com/seedream5_5" id="i-seedream-55" rel="noopener" target="_blank">Seedream 5.5</a></li>
+<li class="card-wrap" data-cat="gen"><a class="c-link" data-en-name="Seedance 2.5" href="https://seed.bytedance.com/seedance2_5" id="i-seedance-25" rel="noopener" target="_blank">Seedance 2.5</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Gamma" href="https://gamma.app" id="i-gamma" rel="noopener" target="_blank">Gamma</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Jasper" href="https://www.jasper.ai" id="i-jasper" rel="noopener" target="_blank">Jasper</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Copy.ai" href="https://www.copy.ai" id="i-copyai" rel="noopener" target="_blank">Copy.ai</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Grammarly" href="https://www.grammarly.com" id="i-grammarly" rel="noopener" target="_blank">Grammarly</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Tongyi Tingwu" href="https://tingwu.aliyun.com" id="i-通义听悟" rel="noopener" target="_blank">Tongyi Tingwu</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="iFLYTEK Listen" href="https://www.iflyrec.com" id="i-讯飞听见" rel="noopener" target="_blank">iFLYTEK Listen</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Otter.ai" href="https://otter.ai" id="i-otterai" rel="noopener" target="_blank">Otter.ai</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Notion AI" href="https://www.notion.so/product/ai" id="i-notion-ai" rel="noopener" target="_blank">Notion AI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="WPS AI" href="https://ai.wps.cn" id="i-wps-ai" rel="noopener" target="_blank">WPS AI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Rytr" href="https://rytr.me" id="i-rytr" rel="noopener" target="_blank">Rytr</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Writesonic" href="https://writesonic.com" id="i-writesonic" rel="noopener" target="_blank">Writesonic</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Jenni AI" href="https://jenni.ai" id="i-jenni-ai" rel="noopener" target="_blank">Jenni AI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="AlphaFold DB" href="https://alphafold.ebi.ac.uk" id="i-alphafold-db" rel="noopener" target="_blank">AlphaFold DB</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="RoseTTAFold" href="https://robetta.bakerlab.org/" id="i-rosettafold" rel="noopener" target="_blank">RoseTTAFold</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="NVIDIA BioNeMo" href="https://www.nvidia.com/en-us/clara/bionemo" id="i-nvidia-bionemo" rel="noopener" target="_blank">NVIDIA BioNeMo</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Isomorphic Labs" href="https://www.isomorphiclabs.com" id="i-isomorphic-labs" rel="noopener" target="_blank">Isomorphic Labs</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Recursion" href="https://www.recursion.com" id="i-recursion" rel="noopener" target="_blank">Recursion</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Viz.ai" href="https://www.viz.ai" id="i-vizai" rel="noopener" target="_blank">Viz.ai</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="PathAI" href="https://www.pathai.com" id="i-pathai" rel="noopener" target="_blank">PathAI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Aidoc" href="https://www.aidoc.com" id="i-aidoc" rel="noopener" target="_blank">Aidoc</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Butterfly Network" href="https://www.butterflynetwork.com" id="i-butterfly-network" rel="noopener" target="_blank">Butterfly Network</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Tempus" href="https://www.tempus.com" id="i-tempus" rel="noopener" target="_blank">Tempus</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Infervision" href="https://www.infervision.com" id="i-推想科技" rel="noopener" target="_blank">Infervision</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Harvey AI" href="https://www.harvey.ai" id="i-harvey-ai" rel="noopener" target="_blank">Harvey AI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Lawgeex" href="https://www.lawgeex.com" id="i-lawgeex" rel="noopener" target="_blank">Lawgeex</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Ironclad" href="https://ironcladapp.com" id="i-ironclad" rel="noopener" target="_blank">Ironclad</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Everlaw" href="https://www.everlaw.com" id="i-everlaw" rel="noopener" target="_blank">Everlaw</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Milvue" href="https://www.powerlaw.ai" id="i-幂律智能" rel="noopener" target="_blank">Milvue</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Kensho" href="https://www.kensho.com" id="i-kensho" rel="noopener" target="_blank">Kensho</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Alpaca" href="https://alpaca.markets" id="i-alpaca" rel="noopener" target="_blank">Alpaca</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="QuantConnect" href="https://www.quantconnect.com" id="i-quantconnect" rel="noopener" target="_blank">QuantConnect</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="AlphaSense" href="https://www.alpha-sense.com" id="i-alphasense" rel="noopener" target="_blank">AlphaSense</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Numerai" href="https://numer.ai" id="i-numerai" rel="noopener" target="_blank">Numerai</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Kavout" href="https://www.kavout.com" id="i-kavout" rel="noopener" target="_blank">Kavout</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Khanmigo" href="https://www.khanmigo.ai" id="i-khanmigo" rel="noopener" target="_blank">Khanmigo</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Duolingo Max" href="https://www.duolingo.com/max" id="i-duolingo-max" rel="noopener" target="_blank">Duolingo Max</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Quizlet" href="https://quizlet.com" id="i-quizlet" rel="noopener" target="_blank">Quizlet</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Century Tech" href="https://www.century.tech" id="i-century-tech" rel="noopener" target="_blank">Century Tech</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Carnegie Learning" href="https://www.carnegielearning.com" id="i-carnegie-learning" rel="noopener" target="_blank">Carnegie Learning</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Squirrel AI" href="https://www.squirrelai.com" id="i-squirrel-ai" rel="noopener" target="_blank">Squirrel AI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Persado" href="https://www.persado.com" id="i-persado" rel="noopener" target="_blank">Persado</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Albert AI" href="https://albert.ai" id="i-albert-ai" rel="noopener" target="_blank">Albert AI</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Anyword" href="https://anyword.com" id="i-anyword" rel="noopener" target="_blank">Anyword</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Optimove" href="https://www.optimove.com" id="i-optimove" rel="noopener" target="_blank">Optimove</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Pencil" href="https://www.pencil.com" id="i-pencil" rel="noopener" target="_blank">Pencil</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="AI Tools" href="https://tools.specul.com/en/" id="i-ai-工具" rel="noopener" target="_blank">AI Tools</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Magic Studio" href="https://magicstudio.com/" id="i-magic-studio" rel="noopener" target="_blank">Magic Studio</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Beautiful.ai" href="https://www.beautiful.ai/" id="i-beautifulai" rel="noopener" target="_blank">Beautiful.ai</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Tome" href="https://tome.app/" id="i-tome" rel="noopener" target="_blank">Tome</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Decktopus" href="https://decktopus.com/" id="i-decktopus" rel="noopener" target="_blank">Decktopus</a></li>
+<li class="card-wrap" data-cat="app"><a class="c-link" data-en-name="Plus AI" href="https://plusai.com/" id="i-plus-ai" rel="noopener" target="_blank">Plus AI</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Hugging Face" href="https://huggingface.co" id="i-hugging-face" rel="noopener" target="_blank">Hugging Face</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="ModelScope" href="https://modelscope.cn" id="i-modelscope-魔搭" rel="noopener" target="_blank">ModelScope</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Ollama" href="https://ollama.com" id="i-ollama" rel="noopener" target="_blank">Ollama</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Replicate" href="https://replicate.com" id="i-replicate" rel="noopener" target="_blank">Replicate</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Civitai" href="https://civitai.com" id="i-civitai" rel="noopener" target="_blank">Civitai</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="OpenRouter" href="https://openrouter.ai" id="i-openrouter" rel="noopener" target="_blank">OpenRouter</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Together AI" href="https://www.together.ai" id="i-together-ai" rel="noopener" target="_blank">Together AI</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Fireworks AI" href="https://fireworks.ai" id="i-fireworks-ai" rel="noopener" target="_blank">Fireworks AI</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Groq" href="https://groq.com" id="i-groq" rel="noopener" target="_blank">Groq</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Anyscale" href="https://www.anyscale.com" id="i-anyscale" rel="noopener" target="_blank">Anyscale</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Modal" href="https://modal.com" id="i-modal" rel="noopener" target="_blank">Modal</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Banana Dev" href="https://www.banana.dev" id="i-banana-dev" rel="noopener" target="_blank">Banana Dev</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Baseten" href="https://www.baseten.co" id="i-baseten" rel="noopener" target="_blank">Baseten</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Leap AI" href="https://www.tryleap.ai" id="i-leap-ai" rel="noopener" target="_blank">Leap AI</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Llama" href="https://dev.meta.ai" id="i-llama" rel="noopener" target="_blank">Llama</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Qwen" href="https://github.com/QwenLM/Qwen" id="i-qwen" rel="noopener" target="_blank">Qwen</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Gemma" href="https://deepmind.google/models/gemma/" id="i-gemma" rel="noopener" target="_blank">Gemma</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Phi" href="https://azure.microsoft.com/products/phi" id="i-phi" rel="noopener" target="_blank">Phi</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="DeepSeek Models" href="https://huggingface.co/deepseek-ai" id="i-deepseek-models" rel="noopener" target="_blank">DeepSeek Models</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="DBRX by Databricks" href="https://www.databricks.com" id="i-dbrx-by-databricks" rel="noopener" target="_blank">DBRX by Databricks</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="OLMo by Allen AI" href="https://allenai.org/olmo" id="i-olmo-by-allen-ai" rel="noopener" target="_blank">OLMo by Allen AI</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="IBM Granite" href="https://www.ibm.com/granite" id="i-ibm-granite" rel="noopener" target="_blank">IBM Granite</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Snowflake Arctic" href="https://www.snowflake.com" id="i-snowflake-arctic" rel="noopener" target="_blank">Snowflake Arctic</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="LM Studio" href="https://lmstudio.ai" id="i-lm-studio" rel="noopener" target="_blank">LM Studio</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="vLLM" href="https://docs.vllm.ai" id="i-vllm" rel="noopener" target="_blank">vLLM</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="llama.cpp" href="https://github.com/ggml-org/llama.cpp" id="i-llamacpp" rel="noopener" target="_blank">llama.cpp</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="MLX" href="https://ml-explore.github.io/mlx/build/html/index.html" id="i-mlx" rel="noopener" target="_blank">MLX</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="SGLang" href="https://docs.sglang.io/" id="i-sglang" rel="noopener" target="_blank">SGLang</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="TensorRT-LLM" href="https://docs.nvidia.com/tensorrt-llm/" id="i-tensorrt-llm" rel="noopener" target="_blank">TensorRT-LLM</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Alibaba Cloud Bailian" href="https://www.aliyun.com/product/bailian" id="i-阿里云百炼" rel="noopener" target="_blank">Alibaba Cloud Bailian</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Volcengine Ark" href="https://www.volcengine.com/product/ark" id="i-火山方舟" rel="noopener" target="_blank">Volcengine Ark</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Huawei Pangu" href="https://www.huaweicloud.com/product/pangu.html" id="i-华为盘古" rel="noopener" target="_blank">Huawei Pangu</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Baidu Qianfan" href="https://cloud.baidu.com/product/qianfan.html" id="i-百度智能云千帆" rel="noopener" target="_blank">Baidu Qianfan</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Zhipu BigModel" href="https://bigmodel.cn/" id="i-智谱-bigmodel" rel="noopener" target="_blank">Zhipu BigModel</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="MiniMax Open Platform" href="https://platform.minimax.cn/" id="i-minimax-开放平台" rel="noopener" target="_blank">MiniMax Open Platform</a></li>
+<li class="card-wrap" data-cat="model"><a class="c-link" data-en-name="Moonshot Open Platform" href="https://platform.kimi.com/" id="i-moonshot-开放平台" rel="noopener" target="_blank">Moonshot Open Platform</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Pinecone" href="https://www.pinecone.io" id="i-pinecone" rel="noopener" target="_blank">Pinecone</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Weaviate" href="https://weaviate.io" id="i-weaviate" rel="noopener" target="_blank">Weaviate</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Chroma" href="https://www.trychroma.com" id="i-chroma" rel="noopener" target="_blank">Chroma</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Milvus" href="https://milvus.io" id="i-milvus" rel="noopener" target="_blank">Milvus</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Qdrant" href="https://qdrant.tech" id="i-qdrant" rel="noopener" target="_blank">Qdrant</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Elasticsearch" href="https://www.elastic.co" id="i-elasticsearch" rel="noopener" target="_blank">Elasticsearch</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="LangChain" href="https://www.langchain.com" id="i-langchain" rel="noopener" target="_blank">LangChain</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="LlamaIndex" href="https://www.llamaindex.ai" id="i-llamaindex" rel="noopener" target="_blank">LlamaIndex</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Langfuse" href="https://langfuse.com" id="i-langfuse" rel="noopener" target="_blank">Langfuse</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Vercel AI SDK" href="https://ai-sdk.dev" id="i-vercel-ai-sdk" rel="noopener" target="_blank">Vercel AI SDK</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Haystack" href="https://haystack.deepset.ai" id="i-haystack" rel="noopener" target="_blank">Haystack</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="TensorFlow" href="https://www.tensorflow.org" id="i-tensorflow" rel="noopener" target="_blank">TensorFlow</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="PyTorch" href="https://pytorch.org" id="i-pytorch" rel="noopener" target="_blank">PyTorch</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="OpenCV" href="https://opencv.org" id="i-opencv" rel="noopener" target="_blank">OpenCV</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Keras" href="https://keras.io" id="i-keras" rel="noopener" target="_blank">Keras</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="ONNX" href="https://onnx.ai" id="i-onnx" rel="noopener" target="_blank">ONNX</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="JAX" href="https://docs.jax.dev/en/latest/" id="i-jax" rel="noopener" target="_blank">JAX</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Weights &amp; Biases" href="https://forge.coreweave.com/wandb" id="i-weights--biases" rel="noopener" target="_blank">Weights &amp; Biases</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="MLflow" href="https://mlflow.org" id="i-mlflow" rel="noopener" target="_blank">MLflow</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Neptune.ai" href="https://neptune.ai" id="i-neptuneai" rel="noopener" target="_blank">Neptune.ai</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="ClearML" href="https://clear.ml" id="i-clearml" rel="noopener" target="_blank">ClearML</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="BentoML" href="https://www.bentoml.com" id="i-bentoml" rel="noopener" target="_blank">BentoML</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="DagsHub" href="https://dagshub.com" id="i-dagshub" rel="noopener" target="_blank">DagsHub</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Metaflow" href="https://metaflow.org" id="i-metaflow" rel="noopener" target="_blank">Metaflow</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Kubeflow" href="https://www.kubeflow.org" id="i-kubeflow" rel="noopener" target="_blank">Kubeflow</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Seldon" href="https://seldon.io" id="i-seldon" rel="noopener" target="_blank">Seldon</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Valohai" href="https://valohai.com" id="i-valohai" rel="noopener" target="_blank">Valohai</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Scale AI" href="https://scale.com" id="i-scale-ai" rel="noopener" target="_blank">Scale AI</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Labelbox" href="https://labelbox.com" id="i-labelbox" rel="noopener" target="_blank">Labelbox</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Label Studio" href="https://labelstud.io" id="i-label-studio" rel="noopener" target="_blank">Label Studio</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="SuperAnnotate" href="https://www.superannotate.com" id="i-superannotate" rel="noopener" target="_blank">SuperAnnotate</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Snorkel AI" href="https://snorkel.ai" id="i-snorkel-ai" rel="noopener" target="_blank">Snorkel AI</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Credo AI" href="https://www.credo.ai" id="i-credo-ai" rel="noopener" target="_blank">Credo AI</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Robust Intelligence" href="https://www.robustintelligence.com" id="i-robust-intelligence" rel="noopener" target="_blank">Robust Intelligence</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Arthur AI" href="https://www.arthur.ai" id="i-arthur-ai" rel="noopener" target="_blank">Arthur AI</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="WhyLabs" href="https://whylabs.ai" id="i-whylabs" rel="noopener" target="_blank">WhyLabs</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Guardrails AI" href="https://www.guardrailsai.com" id="i-guardrails-ai" rel="noopener" target="_blank">Guardrails AI</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="LMSYS Chatbot Arena" href="https://lmsys.org" id="i-lmsys-chatbot-arena" rel="noopener" target="_blank">LMSYS Chatbot Arena</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Stanford HELM" href="https://crfm.stanford.edu/helm" id="i-stanford-helm" rel="noopener" target="_blank">Stanford HELM</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Galileo" href="https://galileo.ai/" id="i-galileo" rel="noopener" target="_blank">Galileo</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="DeepEval" href="https://deepeval.com" id="i-deepeval" rel="noopener" target="_blank">DeepEval</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="TruLens" href="https://www.trulens.org" id="i-trulens" rel="noopener" target="_blank">TruLens</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Composio" href="https://composio.dev" id="i-composio" rel="noopener" target="_blank">Composio</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Prompt flow" href="https://github.com/microsoft/promptflow" id="i-prompt-flow" rel="noopener" target="_blank">Prompt flow</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Exa" href="https://exa.ai" id="i-exa" rel="noopener" target="_blank">Exa</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="Candle" href="https://github.com/huggingface/candle" id="i-candle" rel="noopener" target="_blank">Candle</a></li>
+<li class="card-wrap" data-cat="dev"><a class="c-link" data-en-name="MCP Servers (official collection)" href="https://github.com/modelcontextprotocol/servers" id="i-mcp-servers官方合集" rel="noopener" target="_blank">MCP Servers (official collection)</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="NVIDIA" href="https://www.nvidia.com" id="i-nvidia" rel="noopener" target="_blank">NVIDIA</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="AMD" href="https://www.amd.com" id="i-amd" rel="noopener" target="_blank">AMD</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Intel" href="https://www.intel.com" id="i-intel" rel="noopener" target="_blank">Intel</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="TSMC" href="https://www.tsmc.com" id="i-台积电-tsmc" rel="noopener" target="_blank">TSMC</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="ARM" href="https://www.arm.com" id="i-arm" rel="noopener" target="_blank">ARM</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Cambricon" href="https://www.cambricon.com" id="i-寒武纪" rel="noopener" target="_blank">Cambricon</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Hygon" href="https://www.hygon.cn" id="i-海光信息" rel="noopener" target="_blank">Hygon</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Moore Threads" href="https://www.mthreads.com" id="i-摩尔线程" rel="noopener" target="_blank">Moore Threads</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Horizon Robotics" href="https://www.horizon.auto" id="i-地平线" rel="noopener" target="_blank">Horizon Robotics</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Cerebras" href="https://www.cerebras.ai" id="i-cerebras" rel="noopener" target="_blank">Cerebras</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Graphcore" href="https://www.graphcore.ai" id="i-graphcore" rel="noopener" target="_blank">Graphcore</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="SambaNova" href="https://sambanova.ai" id="i-sambanova" rel="noopener" target="_blank">SambaNova</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="HiSilicon" href="https://www.hisilicon.com" id="i-华为海思" rel="noopener" target="_blank">HiSilicon</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Biren" href="https://www.birentech.com" id="i-壁仞科技" rel="noopener" target="_blank">Biren</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Enflame" href="https://www.enflame-tech.com" id="i-燧原科技" rel="noopener" target="_blank">Enflame</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Imagination" href="https://www.imaginationtech.com" id="i-imagination" rel="noopener" target="_blank">Imagination</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Kunlunxin" href="https://www.kunlunxin.com" id="i-昆仑芯" rel="noopener" target="_blank">Kunlunxin</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Neuralink" href="https://neuralink.com" id="i-neuralink" rel="noopener" target="_blank">Neuralink</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Synchron" href="https://synchron.com" id="i-synchron" rel="noopener" target="_blank">Synchron</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Blackrock Neurotech" href="https://blackrockneurotech.com" id="i-blackrock-neurotech" rel="noopener" target="_blank">Blackrock Neurotech</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Lightmatter" href="https://lightmatter.com" id="i-lightmatter" rel="noopener" target="_blank">Lightmatter</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Ayar Labs" href="https://ayarlabs.com" id="i-ayar-labs" rel="noopener" target="_blank">Ayar Labs</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Lightelligence" href="https://www.lightelligence.io" id="i-曦智科技" rel="noopener" target="_blank">Lightelligence</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="IBM Quantum" href="https://www.ibm.com/quantum" id="i-ibm-quantum" rel="noopener" target="_blank">IBM Quantum</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Google Quantum AI" href="https://quantumai.google" id="i-google-quantum-ai" rel="noopener" target="_blank">Google Quantum AI</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="IonQ" href="https://ionq.com" id="i-ionq" rel="noopener" target="_blank">IonQ</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Quantinuum" href="https://www.quantinuum.com" id="i-quantinuum" rel="noopener" target="_blank">Quantinuum</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Origin Quantum" href="https://www.originqc.com.cn" id="i-本源量子" rel="noopener" target="_blank">Origin Quantum</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Lambda Labs" href="https://lambda.ai" id="i-lambda-labs" rel="noopener" target="_blank">Lambda Labs</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="CoreWeave" href="https://www.coreweave.com" id="i-coreweave" rel="noopener" target="_blank">CoreWeave</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="AutoDL" href="https://www.autodl.com" id="i-autodl" rel="noopener" target="_blank">AutoDL</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="RunPod" href="https://www.runpod.io" id="i-runpod" rel="noopener" target="_blank">RunPod</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Paperspace" href="https://www.paperspace.com" id="i-paperspace" rel="noopener" target="_blank">Paperspace</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Vast.ai" href="https://vast.ai" id="i-vastai" rel="noopener" target="_blank">Vast.ai</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="JarvisLabs" href="https://jarvislabs.ai" id="i-jarvislabs" rel="noopener" target="_blank">JarvisLabs</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Cadence" href="https://www.cadence.com" id="i-cadence" rel="noopener" target="_blank">Cadence</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Synopsys" href="https://www.synopsys.com" id="i-synopsys" rel="noopener" target="_blank">Synopsys</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Keysight" href="https://www.keysight.com" id="i-keysight" rel="noopener" target="_blank">Keysight</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Siemens EDA" href="https://eda.sw.siemens.com" id="i-siemens-eda" rel="noopener" target="_blank">Siemens EDA</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Samsung Semiconductor" href="https://semiconductor.samsung.com" id="i-samsung-semiconductor" rel="noopener" target="_blank">Samsung Semiconductor</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="SK Hynix" href="https://www.skhynix.com" id="i-sk-hynix" rel="noopener" target="_blank">SK Hynix</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Micron" href="https://www.micron.com" id="i-micron" rel="noopener" target="_blank">Micron</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Western Digital" href="https://www.westerndigital.com" id="i-western-digital" rel="noopener" target="_blank">Western Digital</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="YMTC" href="https://www.ymtc.com" id="i-长江存储-ymtc" rel="noopener" target="_blank">YMTC</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="ASML" href="https://www.asml.com" id="i-asml" rel="noopener" target="_blank">ASML</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Applied Materials" href="https://www.appliedmaterials.com" id="i-applied-materials" rel="noopener" target="_blank">Applied Materials</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Lam Research" href="https://www.lamresearch.com" id="i-lam-research" rel="noopener" target="_blank">Lam Research</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Tokyo Electron" href="https://www.tel.com" id="i-tokyo-electron" rel="noopener" target="_blank">Tokyo Electron</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="AMEC" href="https://www.amec-inc.com" id="i-中微半导体-amec" rel="noopener" target="_blank">AMEC</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="SiFive" href="https://www.sifive.com" id="i-sifive" rel="noopener" target="_blank">SiFive</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="RISC-V International" href="https://riscv.org" id="i-risc-v-international" rel="noopener" target="_blank">RISC-V International</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="StarFive" href="https://www.starfivetech.com" id="i-赛昉科技-starfive" rel="noopener" target="_blank">StarFive</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Nuclei System Technology" href="https://www.nucleisys.com" id="i-芯来科技-nuclei" rel="noopener" target="_blank">Nuclei System Technology</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Esperanto" href="https://www.esperanto.ai" id="i-esperanto" rel="noopener" target="_blank">Esperanto</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Infinigence AI" href="https://www.infinigence.com/" id="i-无问芯穹" rel="noopener" target="_blank">Infinigence AI</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Luchen Tech" href="https://www.luchentech.com/" id="i-潞晨科技" rel="noopener" target="_blank">Luchen Tech</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Qujing AI" href="https://www.qujingai.com/" id="i-趋境科技" rel="noopener" target="_blank">Qujing AI</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Qingcheng AI" href="https://www.qc-ai.cn/" id="i-清程极智" rel="noopener" target="_blank">Qingcheng AI</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Jiahe AI" href="https://www.jiahe.ai/" id="i-中科加禾" rel="noopener" target="_blank">Jiahe AI</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="Iluvatar CoreX" href="https://www.iluvatar.com/" id="i-天数智芯" rel="noopener" target="_blank">Iluvatar CoreX</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="NVIDIA RTX Spark" href="https://www.nvidia.com/en-us/products/rtx-spark/" id="i-nvidia-rtx-spark" rel="noopener" target="_blank">NVIDIA RTX Spark</a></li>
+<li class="card-wrap" data-cat="infra"><a class="c-link" data-en-name="NVIDIA DGX Spark" href="https://www.nvidia.com/en-us/products/workstations/dgx-spark/" id="i-nvidia-dgx-spark" rel="noopener" target="_blank">NVIDIA DGX Spark</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Tesla Optimus" href="https://www.tesla.com/AI" id="i-tesla-optimus" rel="noopener" target="_blank">Tesla Optimus</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Figure AI" href="https://www.figure.ai" id="i-figure-ai" rel="noopener" target="_blank">Figure AI</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Boston Dynamics" href="https://bostondynamics.com" id="i-boston-dynamics" rel="noopener" target="_blank">Boston Dynamics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Unitree" href="https://www.unitree.com" id="i-unitree-宇树" rel="noopener" target="_blank">Unitree</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="1X Technologies" href="https://www.1x.tech" id="i-1x-technologies" rel="noopener" target="_blank">1X Technologies</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Agility Robotics" href="https://agilityrobotics.com" id="i-agility-robotics" rel="noopener" target="_blank">Agility Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Fourier" href="https://www.fftai.com" id="i-傅利叶智能" rel="noopener" target="_blank">Fourier</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="AgiBot" href="https://www.agibot.com" id="i-智元机器人" rel="noopener" target="_blank">AgiBot</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Apptronik" href="https://apptronik.com" id="i-apptronik" rel="noopener" target="_blank">Apptronik</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="UBTECH" href="https://www.ubtrobot.com" id="i-优必选科技" rel="noopener" target="_blank">UBTECH</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="CloudMinds" href="https://www.cloudminds.com" id="i-达闼机器人" rel="noopener" target="_blank">CloudMinds</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="EngineAI" href="https://www.engineai.com.cn" id="i-逐际动力" rel="noopener" target="_blank">EngineAI</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Clone Robotics" href="https://www.clonerobotics.com" id="i-clone-robotics" rel="noopener" target="_blank">Clone Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="PAL Robotics" href="https://pal-robotics.com" id="i-pal-robotics" rel="noopener" target="_blank">PAL Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Beyond Imagination" href="https://beyondimagination.co" id="i-beyond-imagination" rel="noopener" target="_blank">Beyond Imagination</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="ABB Robotics" href="https://new.abb.com/products/robotics" id="i-abb-robotics" rel="noopener" target="_blank">ABB Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="FANUC" href="https://www.fanuc.com" id="i-fanuc" rel="noopener" target="_blank">FANUC</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="KUKA" href="https://www.kuka.com" id="i-kuka" rel="noopener" target="_blank">KUKA</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Yaskawa" href="https://www.yaskawa.com" id="i-yaskawa-安川" rel="noopener" target="_blank">Yaskawa</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Estun" href="https://www.estun.com" id="i-埃斯顿自动化" rel="noopener" target="_blank">Estun</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="SIASUN" href="https://www.siasun.com" id="i-新松机器人" rel="noopener" target="_blank">SIASUN</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Pudu Robotics" href="https://www.pudutech.com" id="i-普渡机器人" rel="noopener" target="_blank">Pudu Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name=" Keenon" href="https://www.keenon.com" id="i-擎朗智能" rel="noopener" target="_blank"> Keenon</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Gaussian Robotics" href="https://www.gs-robot.com" id="i-高仙机器人" rel="noopener" target="_blank">Gaussian Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Dreame" href="https://www.dreame.com" id="i-追觅科技" rel="noopener" target="_blank">Dreame</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="ECOVACS" href="https://www.ecovacs.com" id="i-科沃斯" rel="noopener" target="_blank">ECOVACS</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Roborock" href="https://www.roborock.com" id="i-石头科技" rel="noopener" target="_blank">Roborock</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="RoboMaster" href="https://www.dji.com/robomaster-s1" id="i-大疆-robomaster" rel="noopener" target="_blank">RoboMaster</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="ROS.org" href="https://www.ros.org" id="i-rosorg" rel="noopener" target="_blank">ROS.org</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="NVIDIA Isaac" href="https://developer.nvidia.com/isaac" id="i-nvidia-isaac" rel="noopener" target="_blank">NVIDIA Isaac</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="ROS 2" href="https://docs.ros.org/en/rolling" id="i-ros-2" rel="noopener" target="_blank">ROS 2</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Universal Robots" href="https://www.universal-robots.com" id="i-universal-robots" rel="noopener" target="_blank">Universal Robots</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="MuJoCo" href="https://mujoco.org" id="i-mujoco" rel="noopener" target="_blank">MuJoCo</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="NVIDIA Omniverse" href="https://www.nvidia.com/en-us/omniverse" id="i-nvidia-omniverse" rel="noopener" target="_blank">NVIDIA Omniverse</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="CoppeliaSim" href="https://www.coppeliarobotics.com" id="i-coppeliasim" rel="noopener" target="_blank">CoppeliaSim</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Webots" href="https://cyberbotics.com" id="i-webots" rel="noopener" target="_blank">Webots</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Gazebo" href="https://gazebosim.org" id="i-gazebo" rel="noopener" target="_blank">Gazebo</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Waymo" href="https://waymo.com" id="i-waymo" rel="noopener" target="_blank">Waymo</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Cruise" href="https://www.getcruise.com" id="i-cruise" rel="noopener" target="_blank">Cruise</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Apollo" href="https://www.apollo.auto" id="i-百度-apollo" rel="noopener" target="_blank">Apollo</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="WeRide" href="https://www.weride.ai" id="i-文远知行-weride" rel="noopener" target="_blank">WeRide</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Pony.ai" href="https://www.pony.ai" id="i-小马智行-ponyai" rel="noopener" target="_blank">Pony.ai</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Mobileye" href="https://www.mobileye.com" id="i-mobileye" rel="noopener" target="_blank">Mobileye</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Nuro" href="https://www.nuro.ai" id="i-nuro" rel="noopener" target="_blank">Nuro</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Aurora" href="https://aurora.tech" id="i-aurora" rel="noopener" target="_blank">Aurora</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Zoox" href="https://zoox.com" id="i-zoox" rel="noopener" target="_blank">Zoox</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="TuSimple" href="https://iamcreate.ai/" id="i-tusimple" rel="noopener" target="_blank">TuSimple</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Embark Trucks" href="https://www.sec.gov/Archives/edgar/data/1827980/000110465923064691/tm2316862d1_ex99-1.htm" id="i-embark-trucks" rel="noopener" target="_blank">Embark Trucks</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Skydio" href="https://www.skydio.com" id="i-skydio" rel="noopener" target="_blank">Skydio</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="EHang" href="https://www.ehang.com" id="i-亿航智能-ehang" rel="noopener" target="_blank">EHang</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Zipline" href="https://www.zipline.com" id="i-zipline" rel="noopener" target="_blank">Zipline</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Wing" href="https://wing.com" id="i-wing" rel="noopener" target="_blank">Wing</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="XAG" href="https://www.xag.cn" id="i-极飞科技-xag" rel="noopener" target="_blank">XAG</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Intuitive Surgical" href="https://www.intuitive.com" id="i-intuitive-surgical" rel="noopener" target="_blank">Intuitive Surgical</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Medtronic Hugo" href="https://www.medtronic.com" id="i-medtronic-hugo" rel="noopener" target="_blank">Medtronic Hugo</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="CMR Surgical" href="https://cmrsurgical.com" id="i-cmr-surgical" rel="noopener" target="_blank">CMR Surgical</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="TINAVI" href="https://www.tinavi.com/" id="i-天智航" rel="noopener" target="_blank">TINAVI</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Geek+" href="https://www.geekplus.com" id="i-极智嘉-geek" rel="noopener" target="_blank">Geek+</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Locus Robotics" href="https://locusrobotics.com" id="i-locus-robotics" rel="noopener" target="_blank">Locus Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="HAI ROBOTICS" href="https://www.hairobotics.com" id="i-海柔创新" rel="noopener" target="_blank">HAI ROBOTICS</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Seegrid" href="https://seegrid.com" id="i-seegrid" rel="noopener" target="_blank">Seegrid</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Ekso Bionics" href="https://www.eksobionics.com" id="i-ekso-bionics" rel="noopener" target="_blank">Ekso Bionics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="ReWalk Robotics" href="https://golifeward.com" id="i-rewalk-robotics" rel="noopener" target="_blank">ReWalk Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="SuitX" href="https://www.suitx.com" id="i-suitx" rel="noopener" target="_blank">SuitX</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Blue River Technology" href="https://www.bluerivertechnology.com" id="i-blue-river-technology" rel="noopener" target="_blank">Blue River Technology</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="FarmBot" href="https://farm.bot" id="i-farmbot" rel="noopener" target="_blank">FarmBot</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Carbon Robotics" href="https://carbonrobotics.com" id="i-carbon-robotics" rel="noopener" target="_blank">Carbon Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Farming Fortune" href="https://www.fjdynamics.cn/" id="i-丰疆智能" rel="noopener" target="_blank">Farming Fortune</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Iron Ox" href="https://ironox.com" id="i-iron-ox" rel="noopener" target="_blank">Iron Ox</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Oceaneering" href="https://www.oceaneering.com" id="i-oceaneering" rel="noopener" target="_blank">Oceaneering</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Saab Seaeye" href="https://www.saabseaeye.com" id="i-saab-seaeye" rel="noopener" target="_blank">Saab Seaeye</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Blue Robotics" href="https://bluerobotics.com" id="i-blue-robotics" rel="noopener" target="_blank">Blue Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Deep Blue" href="https://www.deepinfar.com" id="i-深之蓝" rel="noopener" target="_blank">Deep Blue</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="RoboCup" href="https://www.robocup.org" id="i-robocup" rel="noopener" target="_blank">RoboCup</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="FIRST Robotics" href="https://www.firstinspires.org" id="i-first-robotics" rel="noopener" target="_blank">FIRST Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="VEX Robotics" href="https://www.vexrobotics.com" id="i-vex-robotics" rel="noopener" target="_blank">VEX Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Maker Faire" href="https://makerfaire.com" id="i-maker-faire" rel="noopener" target="_blank">Maker Faire</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="LEGO Education" href="https://education.lego.com" id="i-lego-education" rel="noopener" target="_blank">LEGO Education</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Arduino" href="https://www.arduino.cc" id="i-arduino" rel="noopener" target="_blank">Arduino</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Raspberry Pi" href="https://www.raspberrypi.com" id="i-raspberry-pi" rel="noopener" target="_blank">Raspberry Pi</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="micro:bit" href="https://microbit.org" id="i-microbit" rel="noopener" target="_blank">micro:bit</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Makeblock" href="https://www.xtool.cn" id="i-makeblock" rel="noopener" target="_blank">Makeblock</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Festo Bionic" href="https://www.festo.com/bionic" id="i-festo-bionic" rel="noopener" target="_blank">Festo Bionic</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Soft Robotics" href="https://www.softroboticsinc.com" id="i-soft-robotics" rel="noopener" target="_blank">Soft Robotics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Piaggio Fast Forward" href="https://www.piaggiofastforward.com" id="i-piaggio-fast-forward" rel="noopener" target="_blank">Piaggio Fast Forward</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="Open Bionics" href="https://openbionics.com" id="i-open-bionics" rel="noopener" target="_blank">Open Bionics</a></li>
+<li class="card-wrap" data-cat="robot"><a class="c-link" data-en-name="RoboBees" href="https://wyss.harvard.edu/technology/robobees" id="i-robobees" rel="noopener" target="_blank">RoboBees</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="arXiv" href="https://arxiv.org" id="i-arxiv" rel="noopener" target="_blank">arXiv</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Semantic Scholar" href="https://www.semanticscholar.org" id="i-semantic-scholar" rel="noopener" target="_blank">Semantic Scholar</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Connected Papers" href="https://www.connectedpapers.com" id="i-connected-papers" rel="noopener" target="_blank">Connected Papers</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="ResearchGate" href="https://www.researchgate.net" id="i-researchgate" rel="noopener" target="_blank">ResearchGate</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Coursera" href="https://www.coursera.org" id="i-coursera" rel="noopener" target="_blank">Coursera</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="edX" href="https://www.edx.org" id="i-edx" rel="noopener" target="_blank">edX</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Udacity" href="https://www.udacity.com" id="i-udacity" rel="noopener" target="_blank">Udacity</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Fast.ai" href="https://www.fast.ai" id="i-fastai" rel="noopener" target="_blank">Fast.ai</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="DeepLearning.AI" href="https://www.deeplearning.ai" id="i-deeplearningai" rel="noopener" target="_blank">DeepLearning.AI</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="LeetCode" href="https://leetcode.com" id="i-leetcode" rel="noopener" target="_blank">LeetCode</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Codecademy" href="https://www.codecademy.com" id="i-codecademy" rel="noopener" target="_blank">Codecademy</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="HackerRank" href="https://www.hackerrank.com" id="i-hackerrank" rel="noopener" target="_blank">HackerRank</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Codewars" href="https://www.codewars.com" id="i-codewars" rel="noopener" target="_blank">Codewars</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Exercism" href="https://exercism.org" id="i-exercism" rel="noopener" target="_blank">Exercism</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="MIT OpenCourseWare" href="https://ocw.mit.edu" id="i-mit-opencourseware" rel="noopener" target="_blank">MIT OpenCourseWare</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Stanford Online" href="https://online.stanford.edu" id="i-stanford-online" rel="noopener" target="_blank">Stanford Online</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Khan Academy" href="https://www.khanacademy.org" id="i-khan-academy" rel="noopener" target="_blank">Khan Academy</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="OpenStax" href="https://openstax.org" id="i-openstax" rel="noopener" target="_blank">OpenStax</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="3Blue1Brown" href="https://www.3blue1brown.com" id="i-3blue1brown" rel="noopener" target="_blank">3Blue1Brown</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Learn Prompting" href="https://learnprompting.org" id="i-learn-prompting" rel="noopener" target="_blank">Learn Prompting</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Prompting Guide" href="https://www.promptingguide.ai" id="i-prompting-guide" rel="noopener" target="_blank">Prompting Guide</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Anthropic Prompt Library" href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" id="i-anthropic-prompt-library" rel="noopener" target="_blank">Anthropic Prompt Library</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="OpenAI Cookbook" href="https://cookbook.openai.com" id="i-openai-cookbook" rel="noopener" target="_blank">OpenAI Cookbook</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="FlowGPT" href="https://flowgpt.com" id="i-flowgpt" rel="noopener" target="_blank">FlowGPT</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Common Crawl" href="https://commoncrawl.org" id="i-common-crawl" rel="noopener" target="_blank">Common Crawl</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Hugging Face Datasets" href="https://huggingface.co/datasets" id="i-hugging-face-datasets" rel="noopener" target="_blank">Hugging Face Datasets</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Google Dataset Search" href="https://datasetsearch.research.google.com" id="i-google-dataset-search" rel="noopener" target="_blank">Google Dataset Search</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="ImageNet" href="https://www.image-net.org" id="i-imagenet" rel="noopener" target="_blank">ImageNet</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="OpenStreetMap" href="https://www.openstreetmap.org" id="i-openstreetmap" rel="noopener" target="_blank">OpenStreetMap</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Rust" href="https://www.rust-lang.org" id="i-rust" rel="noopener" target="_blank">Rust</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Python" href="https://www.python.org" id="i-python" rel="noopener" target="_blank">Python</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="TypeScript" href="https://www.typescriptlang.org" id="i-typescript" rel="noopener" target="_blank">TypeScript</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Go" href="https://go.dev" id="i-go" rel="noopener" target="_blank">Go</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Swift" href="https://www.swift.org" id="i-swift" rel="noopener" target="_blank">Swift</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Deep Learning Book" href="https://www.deeplearningbook.org" id="i-deep-learning-book" rel="noopener" target="_blank">Deep Learning Book</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="d2l.ai" href="https://d2l.ai" id="i-d2lai" rel="noopener" target="_blank">d2l.ai</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Pattern Recognition and Machine Learning" href="https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning" id="i-pattern-recognition-and-machine-learning" rel="noopener" target="_blank">Pattern Recognition and Machine Learning</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Reinforcement Learning: An Introduction" href="https://incompleteideas.net/book/the-book.html" id="i-reinforcement-learning-an-introduction" rel="noopener" target="_blank">Reinforcement Learning: An Introduction</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="The Elements of Statistical Learning" href="https://hastie.su.domains/ElemStatLearn" id="i-the-elements-of-statistical-learning" rel="noopener" target="_blank">The Elements of Statistical Learning</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Zig" href="https://ziglang.org" id="i-zig" rel="noopener" target="_blank">Zig</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Julia" href="https://julialang.org" id="i-julia" rel="noopener" target="_blank">Julia</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Mojo" href="https://mojolang.org" id="i-mojo" rel="noopener" target="_blank">Mojo</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Elicit" href="https://elicit.com" id="i-elicit" rel="noopener" target="_blank">Elicit</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: coding agents" href="https://tools.specul.com/en/mcp/guides/compare-coding-agents.html" id="i-对比写代码-agent-怎么选" rel="noopener" target="_blank">Compare: coding agents</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: chat assistants" href="https://tools.specul.com/en/mcp/guides/compare-chat-assistants.html" id="i-对比聊天助手怎么选" rel="noopener" target="_blank">Compare: chat assistants</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: image &amp; video toolchains" href="https://tools.specul.com/en/mcp/guides/compare-media-tools.html" id="i-对比图像与视频工具链怎么选" rel="noopener" target="_blank">Compare: image &amp; video toolchains</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: local runners" href="https://tools.specul.com/en/mcp/guides/compare-local-runners.html" id="i-对比本地-runner-怎么选" rel="noopener" target="_blank">Compare: local runners</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: agent frameworks" href="https://tools.specul.com/en/mcp/guides/compare-agent-frameworks.html" id="i-对比agent-框架怎么选" rel="noopener" target="_blank">Compare: agent frameworks</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: research tools" href="https://tools.specul.com/en/mcp/guides/compare-research-tools.html" id="i-对比研究工具怎么选" rel="noopener" target="_blank">Compare: research tools</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Compare: three browser agents" href="https://tools.specul.com/en/mcp/guides/compare-browser-agents.html" id="i-对比浏览器-agent-三选一" rel="noopener" target="_blank">Compare: three browser agents</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Exercise: builder cited Q&amp;A" href="https://tools.specul.com/en/mcp/guides/exercise-builder.html" id="i-练习builder-带引用问答" rel="noopener" target="_blank">Exercise: builder cited Q&amp;A</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Exercise: creator three-piece kit" href="https://tools.specul.com/en/mcp/guides/exercise-creator.html" id="i-练习creator-三件套" rel="noopener" target="_blank">Exercise: creator three-piece kit</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Exercise: manager decision memo" href="https://tools.specul.com/en/mcp/guides/exercise-manager.html" id="i-练习manager-决策备忘录" rel="noopener" target="_blank">Exercise: manager decision memo</a></li>
+<li class="card-wrap" data-cat="learn"><a class="c-link" data-en-name="Self-test: 20 questions (with answers)" href="https://tools.specul.com/en/mcp/guides/selftest-20.html" id="i-自测20-题含答案" rel="noopener" target="_blank">Self-test: 20 questions (with answers)</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Hacker News" href="https://news.ycombinator.com" id="i-hacker-news" rel="noopener" target="_blank">Hacker News</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Product Hunt" href="https://www.producthunt.com" id="i-product-hunt" rel="noopener" target="_blank">Product Hunt</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Reddit r/MachineLearning" href="https://www.reddit.com/r/MachineLearning" id="i-reddit-rmachinelearning" rel="noopener" target="_blank">Reddit r/MachineLearning</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Dev.to" href="https://dev.to" id="i-devto" rel="noopener" target="_blank">Dev.to</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Stack Overflow" href="https://stackoverflow.com" id="i-stack-overflow" rel="noopener" target="_blank">Stack Overflow</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="MIT Technology Review" href="https://www.technologyreview.com" id="i-mit-technology-review" rel="noopener" target="_blank">MIT Technology Review</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="The Verge AI" href="https://www.theverge.com/ai-artificial-intelligence" id="i-the-verge-ai" rel="noopener" target="_blank">The Verge AI</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="VentureBeat AI" href="https://venturebeat.com/category/ai" id="i-venturebeat-ai" rel="noopener" target="_blank">VentureBeat AI</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="TechCrunch AI" href="https://techcrunch.com/category/artificial-intelligence" id="i-techcrunch-ai" rel="noopener" target="_blank">TechCrunch AI</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Analytics India Magazine" href="https://analyticsindiamag.com" id="i-analytics-india-magazine" rel="noopener" target="_blank">Analytics India Magazine</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Google DeepMind" href="https://deepmind.google" id="i-google-deepmind" rel="noopener" target="_blank">Google DeepMind</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="OpenAI Research" href="https://openai.com/research" id="i-openai-research" rel="noopener" target="_blank">OpenAI Research</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Meta AI Research" href="https://ai.meta.com/research" id="i-meta-ai-research" rel="noopener" target="_blank">Meta AI Research</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Anthropic Research" href="https://www.anthropic.com/research" id="i-anthropic-research" rel="noopener" target="_blank">Anthropic Research</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="NVIDIA Research" href="https://research.nvidia.com" id="i-nvidia-research" rel="noopener" target="_blank">NVIDIA Research</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Hugging Face Forums" href="https://discuss.huggingface.co" id="i-hugging-face-forums" rel="noopener" target="_blank">Hugging Face Forums</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="AI Alignment Forum" href="https://www.alignmentforum.org" id="i-ai-alignment-forum" rel="noopener" target="_blank">AI Alignment Forum</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="EleutherAI Discord" href="https://www.eleuther.ai" id="i-eleutherai-discord" rel="noopener" target="_blank">EleutherAI Discord</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="BAAI Community" href="https://hub.baai.ac.cn" id="i-智源社区" rel="noopener" target="_blank">BAAI Community</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="OpenAI Developer Forum" href="https://community.openai.com" id="i-openai-developer-forum" rel="noopener" target="_blank">OpenAI Developer Forum</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Lex Fridman Podcast" href="https://lexfridman.com/podcast" id="i-lex-fridman-podcast" rel="noopener" target="_blank">Lex Fridman Podcast</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Machine Learning Street Talk" href="https://www.youtube.com/@MachineLearningStreetTalk" id="i-machine-learning-street-talk" rel="noopener" target="_blank">Machine Learning Street Talk</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Practical AI" href="https://practicalai.show" id="i-practical-ai" rel="noopener" target="_blank">Practical AI</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="Data Skeptic" href="https://dataskeptic.com" id="i-data-skeptic" rel="noopener" target="_blank">Data Skeptic</a></li>
+<li class="card-wrap" data-cat="community"><a class="c-link" data-en-name="This Week in Startups" href="https://www.youtube.com/@ThisWeekInStartups" id="i-this-week-in-startups" rel="noopener" target="_blank">This Week in Startups</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="GitHub" href="https://github.com" id="i-github" rel="noopener" target="_blank">GitHub</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Vercel" href="https://vercel.com" id="i-vercel" rel="noopener" target="_blank">Vercel</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Netlify" href="https://www.netlify.com" id="i-netlify" rel="noopener" target="_blank">Netlify</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="DeepL" href="https://www.deepl.com" id="i-deepl" rel="noopener" target="_blank">DeepL</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Figma" href="https://www.figma.com" id="i-figma" rel="noopener" target="_blank">Figma</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="CodePen" href="https://codepen.io" id="i-codepen" rel="noopener" target="_blank">CodePen</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Kaggle" href="https://www.kaggle.com/" id="i-kaggle" rel="noopener" target="_blank">Kaggle</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="StackBlitz" href="https://stackblitz.com" id="i-stackblitz" rel="noopener" target="_blank">StackBlitz</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Excalidraw" href="https://excalidraw.com" id="i-excalidraw" rel="noopener" target="_blank">Excalidraw</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Obsidian" href="https://obsidian.md" id="i-obsidian" rel="noopener" target="_blank">Obsidian</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Raycast" href="https://www.raycast.com" id="i-raycast" rel="noopener" target="_blank">Raycast</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Warp" href="https://www.warp.dev" id="i-warp" rel="noopener" target="_blank">Warp</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Linear" href="https://linear.app" id="i-linear" rel="noopener" target="_blank">Linear</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Postman" href="https://www.postman.com" id="i-postman" rel="noopener" target="_blank">Postman</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Docker" href="https://www.docker.com" id="i-docker" rel="noopener" target="_blank">Docker</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Supabase" href="https://supabase.com" id="i-supabase" rel="noopener" target="_blank">Supabase</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Glitch" href="https://glitch.com" id="i-glitch" rel="noopener" target="_blank">Glitch</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Cloudflare" href="https://www.cloudflare.com" id="i-cloudflare" rel="noopener" target="_blank">Cloudflare</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="AWS" href="https://aws.amazon.com" id="i-aws" rel="noopener" target="_blank">AWS</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Firebase" href="https://firebase.google.com" id="i-firebase" rel="noopener" target="_blank">Firebase</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="PlanetScale" href="https://planetscale.com" id="i-planetscale" rel="noopener" target="_blank">PlanetScale</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Neon" href="https://neon.com" id="i-neon" rel="noopener" target="_blank">Neon</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Railway" href="https://railway.com" id="i-railway" rel="noopener" target="_blank">Railway</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Fly.io" href="https://fly.io" id="i-flyio" rel="noopener" target="_blank">Fly.io</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Render" href="https://render.com" id="i-render" rel="noopener" target="_blank">Render</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Dribbble" href="https://dribbble.com" id="i-dribbble" rel="noopener" target="_blank">Dribbble</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Behance" href="https://www.behance.net" id="i-behance" rel="noopener" target="_blank">Behance</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Unsplash" href="https://unsplash.com" id="i-unsplash" rel="noopener" target="_blank">Unsplash</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Pexels" href="https://www.pexels.com" id="i-pexels" rel="noopener" target="_blank">Pexels</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Iconify" href="https://iconify.design" id="i-iconify" rel="noopener" target="_blank">Iconify</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="LottieFiles" href="https://lottiefiles.com" id="i-lottiefiles" rel="noopener" target="_blank">LottieFiles</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Datadog" href="https://www.datadoghq.com" id="i-datadog" rel="noopener" target="_blank">Datadog</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Sentry" href="https://sentry.io" id="i-sentry" rel="noopener" target="_blank">Sentry</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Grafana" href="https://grafana.com" id="i-grafana" rel="noopener" target="_blank">Grafana</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="New Relic" href="https://newrelic.com" id="i-new-relic" rel="noopener" target="_blank">New Relic</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="LogRocket" href="https://logrocket.com" id="i-logrocket" rel="noopener" target="_blank">LogRocket</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="D3.js" href="https://d3js.org" id="i-d3js" rel="noopener" target="_blank">D3.js</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Observable" href="https://observablehq.com" id="i-observable" rel="noopener" target="_blank">Observable</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="ECharts" href="https://echarts.apache.org" id="i-echarts" rel="noopener" target="_blank">ECharts</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Plotly" href="https://plotly.com" id="i-plotly" rel="noopener" target="_blank">Plotly</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Chart.js" href="https://www.chartjs.org" id="i-chartjs" rel="noopener" target="_blank">Chart.js</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Namecheap" href="https://www.namecheap.com" id="i-namecheap" rel="noopener" target="_blank">Namecheap</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Cloudflare Domains" href="https://www.cloudflare.com/products/registrar" id="i-cloudflare-domains" rel="noopener" target="_blank">Cloudflare Domains</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="GitHub Pages" href="https://pages.github.com" id="i-github-pages" rel="noopener" target="_blank">GitHub Pages</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Vercel Domains" href="https://vercel.com/docs/domains" id="i-vercel-domains" rel="noopener" target="_blank">Vercel Domains</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Porkbun" href="https://porkbun.com" id="i-porkbun" rel="noopener" target="_blank">Porkbun</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Zapier" href="https://zapier.com" id="i-zapier" rel="noopener" target="_blank">Zapier</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Make" href="https://www.make.com" id="i-make" rel="noopener" target="_blank">Make</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Airtable" href="https://airtable.com" id="i-airtable" rel="noopener" target="_blank">Airtable</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Bubble" href="https://bubble.io" id="i-bubble" rel="noopener" target="_blank">Bubble</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Retool" href="https://retool.com" id="i-retool" rel="noopener" target="_blank">Retool</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="CertiK" href="https://www.certik.com" id="i-certik" rel="noopener" target="_blank">CertiK</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="OpenZeppelin" href="https://www.openzeppelin.com" id="i-openzeppelin" rel="noopener" target="_blank">OpenZeppelin</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Trail of Bits" href="https://www.trailofbits.com" id="i-trail-of-bits" rel="noopener" target="_blank">Trail of Bits</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Quantstamp" href="https://quantstamp.com" id="i-quantstamp" rel="noopener" target="_blank">Quantstamp</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="SlowMist" href="https://www.slowmist.com" id="i-慢雾科技-slowmist" rel="noopener" target="_blank">SlowMist</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="VS Code" href="https://code.visualstudio.com" id="i-vs-code" rel="noopener" target="_blank">VS Code</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Sublime Text" href="https://www.sublimetext.com" id="i-sublime-text" rel="noopener" target="_blank">Sublime Text</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="iTerm2" href="https://iterm2.com" id="i-iterm2" rel="noopener" target="_blank">iTerm2</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Alacritty" href="https://alacritty.org" id="i-alacritty" rel="noopener" target="_blank">Alacritty</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Bruno" href="https://www.usebruno.com" id="i-bruno" rel="noopener" target="_blank">Bruno</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Kong" href="https://konghq.com" id="i-kong" rel="noopener" target="_blank">Kong</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Apigee" href="https://cloud.google.com/apigee" id="i-apigee" rel="noopener" target="_blank">Apigee</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Tyk" href="https://tyk.io" id="i-tyk" rel="noopener" target="_blank">Tyk</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="AWS API Gateway" href="https://aws.amazon.com/api-gateway" id="i-aws-api-gateway" rel="noopener" target="_blank">AWS API Gateway</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Zuplo" href="https://zuplo.com" id="i-zuplo" rel="noopener" target="_blank">Zuplo</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Alfred" href="https://www.alfredapp.com" id="i-alfred" rel="noopener" target="_blank">Alfred</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Rectangle" href="https://rectangleapp.com" id="i-rectangle" rel="noopener" target="_blank">Rectangle</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="AltTab" href="https://alt-tab.app" id="i-alttab" rel="noopener" target="_blank">AltTab</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="1Password" href="https://1password.com" id="i-1password" rel="noopener" target="_blank">1Password</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Bitwarden" href="https://bitwarden.com" id="i-bitwarden" rel="noopener" target="_blank">Bitwarden</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Notion" href="https://www.notion.so" id="i-notion" rel="noopener" target="_blank">Notion</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Windmill" href="https://www.windmill.dev" id="i-windmill" rel="noopener" target="_blank">Windmill</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Temporal" href="https://temporal.io" id="i-temporal" rel="noopener" target="_blank">Temporal</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Google Opal" href="https://opal.google/" id="i-google-opal" rel="noopener" target="_blank">Google Opal</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Microsoft Copilot Studio" href="https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio" id="i-microsoft-copilot-studio" rel="noopener" target="_blank">Microsoft Copilot Studio</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="n8n" href="https://n8n.io" id="i-n8n" rel="noopener" target="_blank">n8n</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Specul prompt &amp; context templates" href="https://tools.specul.com/en/mcp/guides/toolkit-prompt-context.html" id="i-specul-提示词与上下文模板" rel="noopener" target="_blank">Specul prompt &amp; context templates</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Specul agent evaluation &amp; guardrail templates" href="https://tools.specul.com/en/mcp/guides/toolkit-agent-ops.html" id="i-specul-agent-评估与护栏模板" rel="noopener" target="_blank">Specul agent evaluation &amp; guardrail templates</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Specul permission &amp; cost templates" href="https://tools.specul.com/en/mcp/guides/toolkit-rights-cost.html" id="i-specul-权限与成本模板" rel="noopener" target="_blank">Specul permission &amp; cost templates</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Playbook: fix a real bug" href="https://tools.specul.com/en/mcp/guides/playbook-fix-a-bug.html" id="i-playbook修一个真实-bug" rel="noopener" target="_blank">Playbook: fix a real bug</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Playbook: make a 60-second video" href="https://tools.specul.com/en/mcp/guides/playbook-60s-video.html" id="i-playbook做一条-60-秒视频" rel="noopener" target="_blank">Playbook: make a 60-second video</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Playbook: a verifiable research brief" href="https://tools.specul.com/en/mcp/guides/playbook-research-brief.html" id="i-playbook做一份可核查的研究简报" rel="noopener" target="_blank">Playbook: a verifiable research brief</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Playbook: build a support agent" href="https://tools.specul.com/en/mcp/guides/playbook-service-agent.html" id="i-playbook搭一个客服-agent" rel="noopener" target="_blank">Playbook: build a support agent</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Playbook: run a model locally" href="https://tools.specul.com/en/mcp/guides/playbook-local-model.html" id="i-playbook在本机跑一个模型" rel="noopener" target="_blank">Playbook: run a model locally</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Guide: reading mainland availability" href="https://tools.specul.com/en/mcp/guides/cn-availability.html" id="i-指南国内可用性怎么读" rel="noopener" target="_blank">Guide: reading mainland availability</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Brief: 2026 Q3–Q4 changes" href="https://tools.specul.com/en/mcp/guides/changes-2026-q3-q4.html" id="i-速记2026-q3q4-变更" rel="noopener" target="_blank">Brief: 2026 Q3–Q4 changes</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Playbook: 90-day team rollout" href="https://tools.specul.com/en/mcp/guides/playbook-team-90days.html" id="i-playbook团队-90-天落地" rel="noopener" target="_blank">Playbook: 90-day team rollout</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Checklist: procurement &amp; access audit" href="https://tools.specul.com/en/mcp/guides/checklist-procurement-access.html" id="i-清单采购与权限审计" rel="noopener" target="_blank">Checklist: procurement &amp; access audit</a></li>
+<li class="card-wrap" data-cat="tools"><a class="c-link" data-en-name="Power Automate" href="https://www.microsoft.com/en-us/power-platform/products/power-automate" id="i-power-automate" rel="noopener" target="_blank">Power Automate</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="NIST AI Risk Management Framework" href="https://www.nist.gov/itl/ai-risk-management-framework" id="i-nist-ai-risk-management-framework" rel="noopener" target="_blank">NIST AI Risk Management Framework</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="OWASP LLM Top 10" href="https://genai.owasp.org/llm-top-10/" id="i-owasp-llm-top-10" rel="noopener" target="_blank">OWASP LLM Top 10</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="MITRE ATLAS" href="https://atlas.mitre.org/" id="i-mitre-atlas" rel="noopener" target="_blank">MITRE ATLAS</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="AI Incident Database" href="https://incidentdatabase.ai/" id="i-ai-incident-database" rel="noopener" target="_blank">AI Incident Database</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Partnership on AI" href="https://partnershiponai.org/" id="i-partnership-on-ai" rel="noopener" target="_blank">Partnership on AI</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="EU AI Act" href="https://artificialintelligenceact.eu/" id="i-eu-ai-act" rel="noopener" target="_blank">EU AI Act</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="UK AI Safety Institute" href="https://www.aisi.gov.uk/" id="i-uk-ai-safety-institute" rel="noopener" target="_blank">UK AI Safety Institute</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="US AI Safety Institute" href="https://www.nist.gov/aisi" id="i-us-ai-safety-institute" rel="noopener" target="_blank">US AI Safety Institute</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="METR" href="https://metr.org/" id="i-metr" rel="noopener" target="_blank">METR</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Center for AI Safety" href="https://www.safe.ai/" id="i-center-for-ai-safety" rel="noopener" target="_blank">Center for AI Safety</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Anthropic Safety" href="https://www.anthropic.com/safety" id="i-anthropic-safety" rel="noopener" target="_blank">Anthropic Safety</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="OpenAI Safety" href="https://openai.com/safety/" id="i-openai-safety" rel="noopener" target="_blank">OpenAI Safety</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Google DeepMind Safety" href="https://deepmind.google/safety/" id="i-google-deepmind-safety" rel="noopener" target="_blank">Google DeepMind Safety</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="EleutherAI" href="https://www.eleuther.ai/" id="i-eleutherai" rel="noopener" target="_blank">EleutherAI</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="AI Fairness 360" href="https://aif360.res.ibm.com/" id="i-ai-fairness-360" rel="noopener" target="_blank">AI Fairness 360</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Fairlearn" href="https://fairlearn.org/" id="i-fairlearn" rel="noopener" target="_blank">Fairlearn</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Adversarial Robustness Toolbox" href="https://github.com/Trusted-AI/adversarial-robustness-toolbox" id="i-adversarial-robustness-toolbox" rel="noopener" target="_blank">Adversarial Robustness Toolbox</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Garak" href="https://github.com/NVIDIA/garak" id="i-garak" rel="noopener" target="_blank">Garak</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Model Cards for Model Reporting" href="https://arxiv.org/abs/1810.03993" id="i-model-cards-for-model-reporting" rel="noopener" target="_blank">Model Cards for Model Reporting</a></li>
+<li class="card-wrap" data-cat="safety"><a class="c-link" data-en-name="Datasheets for Datasets" href="https://arxiv.org/abs/1803.09010" id="i-datasheets-for-datasets" rel="noopener" target="_blank">Datasheets for Datasets</a></li></ul></noscript>
 <section class="cat-group" data-cat="llm" id="cat-llm">
 <h2 class="cat-h"><span aria-hidden="true" class="cat-dot"></span>LLMs &amp; chat</h2>
 <div class="grid" data-cards="llm">
