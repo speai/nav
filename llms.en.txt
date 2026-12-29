@@ -6,7 +6,7 @@ A directory of AI websites organized into 13 categories; the `ext` (extended dom
 
 ## Size (computed from data — see the build scripts under `scripts/` and `_audit/gen-repo-docs.mjs`)
 
-816 entries / 13 categories (of which 183 ext entries are not on the site; 633 entries / 12 categories are live), tag vocabulary of 98.
+816 entries / 13 categories (of which 183 ext entries are not on the site; 633 entries / 12 categories are live), tag vocabulary of 95.
 
 ## Content map
 
