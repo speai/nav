@@ -17,8 +17,8 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="/brand.js?v=56a95f790cbd"></script>
-<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<script defer="" src="/brand.js?v=ce1d4fefe239"></script>
+<link href="/brand.css?v=ce1d4fefe239" rel="stylesheet"/>
 <link href="/site.css?v=b36eaaba5015" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Directory","url":"https://nav.specul.com/en/","description":"600+ off-site entries, grouped by use; the name opens the official site.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"},"mainEntity":{"@type":"ItemList","numberOfItems":633,"itemListElement":[{"@type":"ListItem","position":1,"name":"ChatGPT","url":"https://chatgpt.com"},{"@type":"ListItem","position":2,"name":"ChatGPT Work","url":"https://chatgpt.com/work"},{"@type":"ListItem","position":3,"name":"Claude","url":"https://claude.com/app-unavailable-in-region"},{"@type":"ListItem","position":4,"name":"Claude Fable 5.2","url":"https://www.anthropic.com/claude/fable"},{"@type":"ListItem","position":5,"name":"Gemini","url":"https://gemini.google.com"},{"@type":"ListItem","position":6,"name":"Gemini Omni","url":"https://deepmind.google/models/gemini-omni/"},{"@type":"ListItem","position":7,"name":"DeepSeek","url":"https://chat.deepseek.com"},{"@type":"ListItem","position":8,"name":"Kimi","url":"https://www.kimi.com"},{"@type":"ListItem","position":9,"name":"通义千问","url":"https://tongyi.aliyun.com"},{"@type":"ListItem","position":10,"name":"文心一言","url":"https://yiyan.baidu.com/"},{"@type":"ListItem","position":11,"name":"豆包","url":"https://www.doubao.com"},{"@type":"ListItem","position":12,"name":"Grok","url":"https://grok.com"},{"@type":"ListItem","position":13,"name":"Perplexity","url":"https://www.perplexity.ai"},{"@type":"ListItem","position":14,"name":"智谱清言","url":"https://chatglm.cn"},{"@type":"ListItem","position":15,"name":"讯飞星火","url":"https://xinghuo.xfyun.cn"},{"@type":"ListItem","position":16,"name":"百川智能","url":"https://www.baichuan-ai.com"},{"@type":"ListItem","position":17,"name":"腾讯混元","url":"https://hunyuan.tencent.com"},{"@type":"ListItem","position":18,"name":"腾讯元宝","url":"https://yuanbao.tencent.com"},{"@type":"ListItem","position":19,"name":"海螺 AI","url":"https://hailuoai.com"},{"@type":"ListItem","position":20,"name":"阶跃星辰","url":"https://www.stepfun.com"}]}}</script>
 <meta content="AI Directory" name="twitter:title"/><meta content="600+ off-site entries, grouped by use; the name opens the official site." name="twitter:description"/><link href="https://nav.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://nav.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://nav.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
@@ -34,18 +34,16 @@
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="Site navigation" class="nav-links">
-<a href="https://specul.com/en/">Home</a>
-<a href="https://learn.specul.com/en/">Learn</a>
-<a href="https://tools.specul.com/en/">Tools</a>
-<a href="https://models.specul.com/en/">Models</a>
-<a href="https://demos.specul.com/en/">Playground</a>
-<a href="https://oss.specul.com/en/">OSS</a>
-<a href="https://hardware.specul.com/en/">Compute</a>
-<a href="https://papers.specul.com/en/">AI Papers</a>
-<a href="https://chain.specul.com/en/">Chain</a>
-<a aria-current="page" href="https://nav.specul.com/en/">AI Directory</a>
-</nav>
+<nav class="nav-links" aria-label="Site navigation">
+        <a href="https://specul.com/en/">Home</a>
+        <a href="https://learn.specul.com/en/">Learn</a>
+        <a href="https://tools.specul.com/en/">Tools</a>
+        <a href="https://models.specul.com/en/">Models</a>
+        <a href="https://demos.specul.com/en/">Playground</a>
+        <a href="https://oss.specul.com/en/">OSS</a>
+        <a href="https://hardware.specul.com/en/">Compute</a>
+        <a href="https://nav.specul.com/en/" aria-current="page">AI Directory</a>
+      </nav>
 <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
@@ -72,17 +70,15 @@
 <button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
-<a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/en/"><span>Learn</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/en/"><span>Tools</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://models.specul.com/en/"><span>Models</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/en/"><span>Playground</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://oss.specul.com/en/"><span>OSS</span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" href="https://hardware.specul.com/en/"><span>Compute</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/en/"><span>AI Papers</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/en/"><span>Chain</span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/en/"><span>AI Directory</span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
+      <a href="https://specul.com/en/"><span>Home</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/en/"><span>Learn</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/en/"><span>Tools</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/en/"><span>Models</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/en/"><span>Playground</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/en/"><span>OSS</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/en/" class="nav-group-start"><span>Compute</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/en/" aria-current="page" class="nav-group-start" data-nav-group="external"><span>AI Directory</span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
 <div class="nav-drawer-foot">
 <p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
 <nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
@@ -827,18 +823,16 @@
 <span class="foot-copy">Specul · specul.com</span>
 </span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt">Content CC BY 4.0</a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt">Code MIT</a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-sites-directory" rel="noopener" target="_blank">Source</a></span>
 </div>
-<nav aria-label="Footer site links" class="foot-sites">
-<a class="site-link" href="https://specul.com/en/">Home</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://learn.specul.com/en/">Learn</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://tools.specul.com/en/">Tools</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://models.specul.com/en/">Models</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://demos.specul.com/en/">Demos</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://oss.specul.com/en/">OSS</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://papers.specul.com/en/">Papers</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://chain.specul.com/en/">Chain</a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://nav.specul.com/en/">Directory</a>
-</nav>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/en/">Home</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/en/">Learn</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/en/">Tools</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/en/">Models</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/en/">Demos</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/en/">OSS</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/en/">Directory</a>
+      </nav>
 <nav aria-label="Legal and privacy" class="foot-legal">
 <a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
 <a href="https://specul.com/en/legal.html#s8">Privacy</a>
@@ -852,7 +846,7 @@
     <a href="https://models.specul.com/en/"><span class="ti" aria-hidden="true">▦</span>Models</a>
     <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More (current section is in this menu)" data-current="true"><span class="ti" aria-hidden="true">⋯</span>More</button>
 </nav>
-<script src="/directory-data.js?v=4697794e8e85"></script><script>(function(){
+<script src="/directory-data.js?v=99acdf708a07"></script><script>(function(){
   const data=window.__NAV_DIR_DATA||[];
   const isEn=document.documentElement.lang==='en';
   const esc=(s)=>String(s==null?'':s).replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -861,14 +855,15 @@
   document.querySelectorAll('#dir .cat-group .grid[data-cards]').forEach((g)=>{ grids[g.getAttribute('data-cards')]=g; });
   const out={};
   for(const r of data){
-    const nz=r[0], ne=r[1], cat=r[2], u=r[3], cls=r[4], noteZh=r[5], noteEn=r[6], id=r[7], tags=r[8];
+    const nz=r[0], ne=r[1], cat=r[2], u=r[3], cls=r[4], noteZh=r[5], noteEn=r[6], id=r[7], tags=r[8], dos=r[9]||'';
     const dead=cls==='is-dead';
     const tag=dead?'div':'a';
     const attrs=dead?'':' href="'+esc(u)+'" target="_blank" rel="noopener"';
     const note=cls?'<span class="c-warn">'+bi(noteZh,noteEn)+'</span>':'';
+    const dosLink=dos?'<a class="c-dossier" href="https://tools.specul.com/'+esc(dos)+'.html">'+bi('本站有档案 →','Dossier →')+'</a>':'';
     const html='<div class="card-wrap" data-cat="'+esc(cat)+'" data-tags="'+esc(tags)+'">'
       +'<'+tag+' class="c-link'+(cls?' '+esc(cls):'')+'" id="'+esc(id)+'"'+attrs+'>'
-      +'<span class="c-nm">'+bi(nz,ne)+'</span>'+note+'</'+tag+'></div>';
+      +'<span class="c-nm">'+bi(nz,ne)+'</span>'+note+'</'+tag+'>'+dosLink+'</div>';
     (out[cat]||(out[cat]=[])).push(html);
   }
   for(const cat of Object.keys(out)){ if(grids[cat]) grids[cat].innerHTML=out[cat].join(''); }
