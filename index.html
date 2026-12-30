@@ -17,8 +17,8 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="brand.js?v=56a95f790cbd"></script>
-<link href="brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<script defer="" src="brand.js?v=ce1d4fefe239"></script>
+<link href="brand.css?v=ce1d4fefe239" rel="stylesheet"/>
 <link href="site.css?v=b36eaaba5015" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI 导航 · 站外 AI 网站目录","url":"https://nav.specul.com/","description":"AI 导航：按用途整理的站外 AI 网站目录，点名字直接去官网；打不开的会标出来。收录 600+ 条站外工具与官网入口，按用途分组并标注可用状态。","inLanguage":"zh-Hans","isPartOf":{"@type":"WebSite","name":"Specul · 投机取巧","url":"https://specul.com/"},"mainEntity":{"@type":"ItemList","numberOfItems":633,"itemListElement":[{"@type":"ListItem","position":1,"name":"ChatGPT","url":"https://chatgpt.com"},{"@type":"ListItem","position":2,"name":"ChatGPT Work","url":"https://chatgpt.com/work"},{"@type":"ListItem","position":3,"name":"Claude","url":"https://claude.com/app-unavailable-in-region"},{"@type":"ListItem","position":4,"name":"Claude Fable 5.2","url":"https://www.anthropic.com/claude/fable"},{"@type":"ListItem","position":5,"name":"Gemini","url":"https://gemini.google.com"},{"@type":"ListItem","position":6,"name":"Gemini Omni","url":"https://deepmind.google/models/gemini-omni/"},{"@type":"ListItem","position":7,"name":"DeepSeek","url":"https://chat.deepseek.com"},{"@type":"ListItem","position":8,"name":"Kimi","url":"https://www.kimi.com"},{"@type":"ListItem","position":9,"name":"通义千问","url":"https://tongyi.aliyun.com"},{"@type":"ListItem","position":10,"name":"文心一言","url":"https://yiyan.baidu.com/"},{"@type":"ListItem","position":11,"name":"豆包","url":"https://www.doubao.com"},{"@type":"ListItem","position":12,"name":"Grok","url":"https://grok.com"},{"@type":"ListItem","position":13,"name":"Perplexity","url":"https://www.perplexity.ai"},{"@type":"ListItem","position":14,"name":"智谱清言","url":"https://chatglm.cn"},{"@type":"ListItem","position":15,"name":"讯飞星火","url":"https://xinghuo.xfyun.cn"},{"@type":"ListItem","position":16,"name":"百川智能","url":"https://www.baichuan-ai.com"},{"@type":"ListItem","position":17,"name":"腾讯混元","url":"https://hunyuan.tencent.com"},{"@type":"ListItem","position":18,"name":"腾讯元宝","url":"https://yuanbao.tencent.com"},{"@type":"ListItem","position":19,"name":"海螺 AI","url":"https://hailuoai.com"},{"@type":"ListItem","position":20,"name":"阶跃星辰","url":"https://www.stepfun.com"}]}}</script>
 <link href="https://nav.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://nav.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://nav.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=44cdda67decc"/>
@@ -34,18 +34,16 @@
 <span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
-<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
-<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
-<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
-<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a aria-current="page" href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
-</nav>
+<nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://nav.specul.com/" aria-current="page"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
 <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
@@ -72,17 +70,15 @@
 <button aria-label="关闭" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
-<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" aria-current="page" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
 <div class="nav-drawer-foot">
 <p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
 <nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
@@ -827,18 +823,16 @@
 <span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
 </span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-sites-directory" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
 </div>
-<nav aria-label="Footer site links" class="foot-sites">
-<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
-</nav>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
 <nav aria-label="Legal and privacy" class="foot-legal">
 <a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
 <a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
@@ -852,7 +846,7 @@
     <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
     <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-current="true" data-ui-aria-label-zh="更多（当前栏目在菜单内）" data-ui-aria-label-en="More (current section is in this menu)"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
 </nav>
-<script src="directory-data.js?v=4697794e8e85"></script><script>(function(){
+<script src="directory-data.js?v=99acdf708a07"></script><script>(function(){
   const data=window.__NAV_DIR_DATA||[];
   const isEn=document.documentElement.lang==='en';
   const esc=(s)=>String(s==null?'':s).replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -861,14 +855,15 @@
   document.querySelectorAll('#dir .cat-group .grid[data-cards]').forEach((g)=>{ grids[g.getAttribute('data-cards')]=g; });
   const out={};
   for(const r of data){
-    const nz=r[0], ne=r[1], cat=r[2], u=r[3], cls=r[4], noteZh=r[5], noteEn=r[6], id=r[7], tags=r[8];
+    const nz=r[0], ne=r[1], cat=r[2], u=r[3], cls=r[4], noteZh=r[5], noteEn=r[6], id=r[7], tags=r[8], dos=r[9]||'';
     const dead=cls==='is-dead';
     const tag=dead?'div':'a';
     const attrs=dead?'':' href="'+esc(u)+'" target="_blank" rel="noopener"';
     const note=cls?'<span class="c-warn">'+bi(noteZh,noteEn)+'</span>':'';
+    const dosLink=dos?'<a class="c-dossier" href="https://tools.specul.com/'+esc(dos)+'.html">'+bi('本站有档案 →','Dossier →')+'</a>':'';
     const html='<div class="card-wrap" data-cat="'+esc(cat)+'" data-tags="'+esc(tags)+'">'
       +'<'+tag+' class="c-link'+(cls?' '+esc(cls):'')+'" id="'+esc(id)+'"'+attrs+'>'
-      +'<span class="c-nm">'+bi(nz,ne)+'</span>'+note+'</'+tag+'></div>';
+      +'<span class="c-nm">'+bi(nz,ne)+'</span>'+note+'</'+tag+'>'+dosLink+'</div>';
     (out[cat]||(out[cat]=[])).push(html);
   }
   for(const cat of Object.keys(out)){ if(grids[cat]) grids[cat].innerHTML=out[cat].join(''); }
