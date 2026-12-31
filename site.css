@@ -669,6 +669,7 @@ html[data-lang="zh"] .c-tg i span[data-en] { margin-left: .35em; }
   font: 700 var(--fs-2xs)/1.5 var(--font-label); font-variant-numeric: tabular-nums;
 }
 .dir-body .grid { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.dir-links .dir-hint { color: var(--ink-faint); }
 .dir-body .card-wrap {
   display: flex; align-items: center; gap: 2px; min-width: 0;
   min-height: 34px; border-bottom: 1px solid var(--line);
@@ -694,4 +695,36 @@ html[data-lang="zh"] .c-tg i span[data-en] { margin-left: .35em; }
   .dir-cats { top: 54px; flex-wrap: nowrap; overflow-x: auto; padding: var(--sp-2) 0; }
   .dir-body .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dir-body .c-dossier { display: none; }
+}
+
+/* ===== 2026-12-31 R57：导航站再精简 —— 去掉大标题与说明，只留搜索条；档案与站名同一行左右各点各的 ===== */
+.site-hero.site-hero--nav { padding: 6px 0 0; }
+.site-hero--nav .site-hero-row { display: block; }
+.site-hero--nav .dir-tools { flex: 1 1 auto; max-width: none; width: 100%; justify-content: flex-start; }
+.site-hero--nav .dir-search { flex: 1 1 auto; max-width: none; }
+.site-hero--nav .dir-search input { min-height: 44px; }
+.site-hero--nav #q { max-width: none; }
+.site-hero--nav + .dir-links { margin: 6px auto 6px; }
+/* 卡片行：站名链接占左侧，档案胶囊贴右侧（两者是兄弟链接，各点各的）。
+   之前 .card-wrap 继承 flex-direction: column，档案被折到第二行 → 每格 2 行高；这里显式改回 row。 */
+.dir-body .card-wrap {
+  flex-direction: row; align-items: center; gap: 0;
+  min-height: 34px; border-bottom: 1px solid var(--line);
+  content-visibility: auto; contain-intrinsic-size: auto 34px;
+}
+.dir-body .card-wrap[hidden] { display: none; }
+.dir-body .card-wrap .c-link { min-height: 34px !important; height: 34px; padding: 4px 6px; }
+.dir-body .c-dossier {
+  flex: none; margin: 0 4px 0 0; padding: 2px 6px; border-radius: 999px;
+  background: var(--brand-soft); color: var(--brand);
+  font-size: var(--fs-2xs); font-weight: 600; line-height: 1.3;
+  text-decoration: none; white-space: nowrap;
+}
+.dir-body .c-dossier:hover { background: var(--brand); color: var(--brand-on); }
+@media (max-width: 720px) {
+  .site-hero.site-hero--nav { padding: 4px 0 0; }
+  .site-hero--nav + .dir-links { margin: 5px auto 4px; }
+  /* 手机端也保留「档案」在右侧，不隐藏；缩一点内边距，名称仍可省略号截断。 */
+  .dir-body .c-dossier { display: inline-block; margin-right: 3px; padding: 2px 5px; font-size: var(--fs-2xs); }
+  .dir-body .c-link { padding: 5px 5px; }
 }
