@@ -100,7 +100,12 @@
 
   q.addEventListener('input', () => { apply(); syncUrl(); });
   tag?.addEventListener('change', () => { apply(); syncUrl(); });
-  chips.forEach((c) => c.addEventListener('click', () => { setCat(c.dataset.cat); apply(); syncUrl(); }));
+  chips.forEach((c) => c.addEventListener('click', () => {
+    setCat(c.dataset.cat); apply(); syncUrl();
+    /* 从目录中部切换分类时回到列表起点，避免停留在已隐藏的条目高度里。 */
+    const dir = document.getElementById('dir');
+    if (dir && dir.getBoundingClientRect().top < 0) dir.scrollIntoView({ block: 'start' });
+  }));
   const reset = document.getElementById('directory-reset');
   if (reset) reset.addEventListener('click', () => { resetFilters(); syncUrl(); q.focus(); });
   window.addEventListener('hashchange', () => { readUrl(); apply(); scrollToAnchor(); });
